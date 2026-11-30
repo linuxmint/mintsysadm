@@ -7,7 +7,7 @@
     <property name="window-position">center</property>
     <property name="default-width">640</property>
     <property name="default-height">480</property>
-    <property name="icon-name">preferences-desktop-user</property>
+    <property name="icon-name">mintsysadm-settings-user</property>
     <child>
       <!-- n-columns=2 n-rows=3 -->
       <object class="GtkGrid">

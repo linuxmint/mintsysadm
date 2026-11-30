@@ -26,7 +26,7 @@ StartupWMClass=mintsysadm
 additionalfiles.generate(DOMAIN, PATH, "usr/share/applications/mintsysadm.desktop", prefix, _("System Administration"), _("Configure the system"), suffix, keywords=_("system;administration;boot;grub;kernel;environment;variables;sleep;suspend;hibernate;hybrid;swap;resume")) # type: ignore
 
 suffix = """Exec=mintsysadm-settings-user
-Icon=preferences-desktop-user
+Icon=mintsysadm-settings-user
 Terminal=false
 Type=Application
 Categories=Settings;
@@ -36,7 +36,7 @@ StartupWMClass=mintsysadm-settings-user
 additionalfiles.generate(DOMAIN, PATH, "usr/share/applications/mintsysadm-settings-user.desktop", prefix, _("Account details"), _("User account and password"), suffix, keywords=_("user;account;password;avatar")) # type: ignore
 
 suffix = """Exec=pkexec mintsysadm --users
-Icon=system-users
+Icon=mintsysadm-users
 Terminal=false
 X-MultipleArgs=false
 Type=Application
