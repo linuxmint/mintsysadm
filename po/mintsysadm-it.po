@@ -8,21 +8,21 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-10-26 13:35+0000\n"
-"PO-Revision-Date: 2026-10-27 09:30+0000\n"
-"Last-Translator: Dragone2 <Unknown>\n"
+"PO-Revision-Date: 2026-12-02 16:30+0000\n"
+"Last-Translator: lang-it <Unknown>\n"
 "Language-Team: Italian <it@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:49+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: generate_desktop_files:26 generate_desktop_files:74
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:99
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:362
 #: usr/share/mintsysadm/mintsysadm.ui.h:58
 msgid "System Administration"
-msgstr "Amministrazione di sistema"
+msgstr "Amministrazione del sistema"
 
 #: generate_desktop_files:26
 msgid "Configure the system"
@@ -54,7 +54,7 @@ msgstr "Utenti"
 
 #: generate_desktop_files:47
 msgid "Add or remove users"
-msgstr "Aggiungi o riumovi utenti"
+msgstr "Aggiungi o riumuovi utenti"
 
 #: generate_desktop_files:47
 msgid "users;accounts"
@@ -90,7 +90,7 @@ msgid ""
 "Running update-grub...\n"
 "\n"
 msgstr ""
-"Eseguendo update-grub...\n"
+"Eseguo update-grub...\n"
 "\n"
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:270
@@ -251,7 +251,7 @@ msgid ""
 "metapackages are protected."
 msgstr ""
 "I seguenti pacchetti verranno rimossi. Il kernel attivo e i metapacchetti "
-"monitorati sono protetti."
+"seguiti sono protetti."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:700
 msgid "Packages to keep"
@@ -314,11 +314,11 @@ msgstr "Sconosciuto"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:979
 msgid "Tracked series:"
-msgstr "Serie tracciate:"
+msgstr "Serie seguite:"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:985
 msgid "Versions kept per tracked series:"
-msgstr "Versioni conservate per ciascuna serie tracciata:"
+msgstr "Versioni mantenute per ciascuna serie seguita:"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1007
 msgid "Kernel version"
@@ -345,7 +345,7 @@ msgstr "Edge"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1065
 msgid "(manually tracked)"
-msgstr "(tracciamento manuale)"
+msgstr "(seguita manualmente)"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1075
 msgid "Unknown date"
@@ -404,12 +404,12 @@ msgstr "Segui"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1234
 msgid "Mark as untracked"
-msgstr "Marca come non seguito"
+msgstr "Imposta come non seguito"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1241
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1305
 msgid "Mark as tracked"
-msgstr "Marca come seguito"
+msgstr "Imposta come seguito"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1272
 #, python-format
@@ -421,13 +421,13 @@ msgid ""
 "Without tracking, this computer will no longer receive security updates for "
 "this kernel series."
 msgstr ""
-"Senza il monitoraggio, questo computer non riceverà più aggiornamenti di "
-"sicurezza per questa serie di kernel."
+"Se non si segue la serie, questo computer non riceverà più aggiornamenti di "
+"sicurezza per questi kernel."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1296
 #, python-format
 msgid "Mark the %s series as tracked?"
-msgstr "Marcare la serie %s come monitorata?"
+msgstr "Impostare la serie %s come seguita?"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1300
 msgid ""
@@ -435,7 +435,7 @@ msgid ""
 "to ensure that an appropriate metapackage is installed or that kernel "
 "updates are handled another way."
 msgstr ""
-"Questa serie verrà considerata monitorata manualmente. È responsabilità "
+"Questa serie verrà considerata seguita manualmente. È responsabilità "
 "dell'utente assicurarsi che sia installato un metapackage appropriato o che "
 "gli aggiornamenti del kernel vengano gestiti in un altro modo."
 
@@ -560,12 +560,12 @@ msgstr "L'area di swap (%(swap)s) è almeno pari alla memoria (%(ram)s)."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:347
 msgid "Resume device"
-msgstr "Dispositivo di ripristino"
+msgstr "Dispositivo di riavvio"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:350
 #, python-format
 msgid "The resume device will be set to %s upon reboot."
-msgstr "Il dispositivo di ripristino verrà impostato su %s al riavvio."
+msgstr "Il dispositivo di riavvio verrà impostato su %s al riavvio."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:354
 #, python-format
@@ -582,7 +582,7 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:362
 msgid "No resume device is set."
-msgstr "Non è impostato alcun dispositivo di ripristino."
+msgstr "Non è impostato alcun dispositivo di riavvio."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:379
 #, python-format
@@ -590,7 +590,7 @@ msgid ""
 "The resume offset (%(current)d) does not match the start of %(path)s "
 "(%(expected)d)."
 msgstr ""
-"L'offset di ripresa (%(current)d) non corrisponde all'inizio di %(path)s "
+"L'offset di riavvio (%(current)d) non corrisponde all'inizio di %(path)s "
 "(%(expected)d)."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:381
@@ -599,7 +599,7 @@ msgid ""
 "The resume device (%(major)d:%(minor)d) does not match any swap partition or "
 "swap file in use."
 msgstr ""
-"Il dispositivo di ripristino (%(major)d:%(minor)d) non corrisponde ad alcuna "
+"Il dispositivo di riavvio (%(major)d:%(minor)d) non corrisponde ad alcuna "
 "partizione di swap o file di swap in uso."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:385
@@ -607,13 +607,13 @@ msgstr ""
 msgid ""
 "The resume device is set to the swap file %(path)s (offset %(offset)d)."
 msgstr ""
-"Il dispositivo di ripristino è impostato sul file di swap %(path)s (offset "
+"Il dispositivo di riavvio è impostato sul file di swap %(path)s (offset "
 "%(offset)d)."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:387
 #, python-format
 msgid "The resume device is set to %s."
-msgstr "Il dispositivo di ripristino è impostato su %s."
+msgstr "Il dispositivo di riavvio è impostato su %s."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:396
 msgid "No problems detected"
@@ -626,7 +626,7 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:409
 msgid "Set as resume device"
-msgstr "Imposta come dispositivo di ripristino"
+msgstr "Imposta come dispositivo di riavvio"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:434
 msgid "The system could not be asked which sleep modes are available."
@@ -923,7 +923,7 @@ msgid ""
 "No kernel series are tracked. This computer may not receive kernel security "
 "updates.\n"
 msgstr ""
-"Non viene monitorata alcuna serie del kernel. Questo computer potrebbe non "
+"Non viene seguita alcuna serie di kernel. Questo computer potrebbe non "
 "ricevere aggiornamenti di sicurezza del kernel.\n"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:26
@@ -944,11 +944,11 @@ msgstr "Rimuove automaticamente i kernel più vecchi"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:30
 msgid "Number of installed kernels to keep in each tracked series"
-msgstr "Numero di kernel installati da mantenere in ogni serie monitorata"
+msgstr "Numero di kernel installati da mantenere in ogni serie seguita"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:31
 msgid "The active kernel and tracked metapackages are always protected."
-msgstr "Il kernel attivo e i metapacchetti monitorati sono sempre protetti."
+msgstr "Il kernel attivo e i metapacchetti seguiti sono sempre protetti."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:32
 msgid "History"

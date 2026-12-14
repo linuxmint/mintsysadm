@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-10-26 13:35+0000\n"
-"PO-Revision-Date: 2026-11-05 14:51+0000\n"
+"PO-Revision-Date: 2026-12-10 00:26+0000\n"
 "Last-Translator: Moo <hazap@hotmail.com>\n"
 "Language-Team: Lithuanian <lt@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: generate_desktop_files:26 generate_desktop_files:74
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:99
@@ -33,46 +33,53 @@ msgid ""
 "system;administration;boot;grub;kernel;environment;variables;sleep;suspend;hi"
 "bernate;hybrid;swap;resume"
 msgstr ""
+"system;administration;boot;grub;kernel;environment;variables;sleep;suspend;hi"
+"bernate;hybrid;swap;resume;sistema;administravimas;paleidimas;grub;branduolys"
+";aplinkos;kintamieji;miegas;pristabdyti;pristabdymas;užmigdymas;uzmigdymas;už"
+"migdyti;uzmigdyti;mišrus;mišraus;misrus;misraus;hibridinis;sukeitimų "
+"failas;sukeitimu failas;sukeitimų sritis;sukeitimu sritis;pratęsti"
 
 #: generate_desktop_files:36
 msgid "Account details"
-msgstr ""
+msgstr "Paskyros informacija"
 
 #: generate_desktop_files:36
 msgid "User account and password"
-msgstr ""
+msgstr "Naudotojo paskyra ir slaptažodis"
 
 #: generate_desktop_files:36
 msgid "user;account;password;avatar"
 msgstr ""
+"user;account;password;avatar;naudotojas;paskyra;slaptažodis;slaptazodis;avata"
+"ras;nuotrauka"
 
 #: generate_desktop_files:47 usr/share/mintsysadm/mintsysadm.ui.h:1
 msgid "Users"
-msgstr ""
+msgstr "Naudotojai"
 
 #: generate_desktop_files:47
 msgid "Add or remove users"
-msgstr ""
+msgstr "Pridėti arba šalinti naudotojus"
 
 #: generate_desktop_files:47
 msgid "users;accounts"
-msgstr ""
+msgstr "users;accounts;naudotojai;paskyros"
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:123
 msgid "Add a boot argument"
-msgstr ""
+msgstr "Pridėti operacinės sistemos paleidimo argumentą"
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:123
 msgid "If the argument is not recognized by the kernel it will be ignored."
-msgstr ""
+msgstr "Jei branduolys neatpažins argumento, jo bus nepaisoma."
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:138
 msgid "Add an environment variable"
-msgstr ""
+msgstr "Pridėti aplinkos kintamąjį"
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:138
 msgid "Enter the variable in NAME=VALUE format."
-msgstr ""
+msgstr "Įveskite kintamąjį formatu PAVADINIMAS=REIKŠMĖ."
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:167
 msgid "Quit"
@@ -81,29 +88,31 @@ msgstr ""
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:179
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:360
 msgid "About"
-msgstr ""
+msgstr "Apie"
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:269
 msgid ""
 "Running update-grub...\n"
 "\n"
 msgstr ""
+"Vykdoma update-grub...\n"
+"\n"
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:270
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:756
 #: usr/share/mintsysadm/mintsysadm.ui.h:62
 msgid "Processing..."
-msgstr ""
+msgstr "Apdorojama..."
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:333
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:803
 msgid "Success"
-msgstr ""
+msgstr "Pavyko"
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:335
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:807
 msgid "Error"
-msgstr ""
+msgstr "Klaida"
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:347
 msgid "Boot arguments cannot include space characters."
@@ -111,117 +120,117 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:353
 msgid "Environment variables must use the NAME=VALUE format."
-msgstr ""
+msgstr "Aplinkos kintamieji privalo naudoti formatą PAVADINIMAS=REIKŠMĖ."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:247
 msgid "All kernels"
-msgstr ""
+msgstr "Visi branduoliai"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:253
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:760
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:878
 #: usr/share/mintsysadm/mintsysadm.ui.h:60
 msgid "Close"
-msgstr ""
+msgstr "Užverti"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:255
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:437
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:498
 msgid "Protect"
-msgstr ""
+msgstr "Apsaugoti"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:259
 msgid "Protected kernels are never removed during cleanup."
-msgstr ""
+msgstr "Apsaugoti branduoliai išvalymo metu niekada nepašalinami."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:262
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:434
 msgid "Install"
-msgstr ""
+msgstr "Įdiegti"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:270
 msgid "Series"
-msgstr ""
+msgstr "Serija"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:272
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:284
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:298
 msgid "All"
-msgstr ""
+msgstr "Visos"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:282
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:374
 msgid "Flavor"
-msgstr ""
+msgstr "Atmaina"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:296
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:375
 msgid "Status"
-msgstr ""
+msgstr "Būsena"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:299
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:317
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:486
 msgid "Active"
-msgstr ""
+msgstr "Aktyvus"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:300
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:315
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:484
 msgid "Active, protected"
-msgstr ""
+msgstr "Aktyvus, apsaugotas"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:301
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:323
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:492
 msgid "Installed"
-msgstr ""
+msgstr "Įdiegtas"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:304
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:321
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:490
 msgid "Installed, protected"
-msgstr ""
+msgstr "Įdiegtas, apsaugotas"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:306
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:326
 msgid "Available"
-msgstr ""
+msgstr "Prieinamas"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:373
 msgid "Version"
-msgstr ""
+msgstr "Versija"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:384
 msgid "Links"
-msgstr ""
+msgstr "Nuorodos"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:386
 msgid "Bug reports"
-msgstr ""
+msgstr "Pranešimai apie klaidas"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:392
 msgid "Changelog"
-msgstr ""
+msgstr "Keitinių žurnalas"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:434
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:622
 msgid "Remove"
-msgstr ""
+msgstr "Šalinti"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:437
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:496
 msgid "Unprotect"
-msgstr ""
+msgstr "Nebeapsaugoti"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:606
 msgid "This kernel cannot be removed."
-msgstr ""
+msgstr "Šis branduolys negali būti pašalintas."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:616
 #, python-format
 msgid "Remove kernel %s?"
-msgstr ""
+msgstr "Šalinti branduolį %s?"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:619
 #, python-format
@@ -229,15 +238,17 @@ msgid ""
 "The following packages will be removed:\n"
 "%s"
 msgstr ""
+"Bus pašalinti šie paketai:\n"
+"%s"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:646
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:665
 msgid "There are no older kernels to remove."
-msgstr ""
+msgstr "Nėra senesnių branduolių, kuriuos šalinti."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:682
 msgid "Remove older kernels?"
-msgstr ""
+msgstr "Šalinti senesnius branduolius?"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:687
 msgid ""
@@ -247,60 +258,62 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:700
 msgid "Packages to keep"
-msgstr ""
+msgstr "Paketai, kuriuos palikti"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:705
 msgid "Packages to remove"
-msgstr ""
+msgstr "Paketai, kuriuos šalinti"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:709
 msgid "Clean up"
-msgstr ""
+msgstr "Išvalyti"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:720
 msgid "Cleaning up kernels"
-msgstr ""
+msgstr "Išvalomi branduoliai"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:744
 msgid ""
 "Starting kernel cleanup...\n"
 "\n"
 msgstr ""
+"Pradedamas branduolių išvalymas...\n"
+"\n"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:753
 #: usr/share/mintsysadm/mintsysadm.ui.h:61
 msgid "Result:"
-msgstr ""
+msgstr "Rezultatas:"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:866
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:872
 msgid "Kernel cleanup history"
-msgstr ""
+msgstr "Branduolių išvalymo istorija"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:867
 msgid "No cleanup has run yet."
-msgstr ""
+msgstr "Dar nebuvo paleistas joks išvalymas."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:943
 #, python-format
 msgid "%d packages removed"
-msgstr ""
+msgstr "Pašalinta paketų: %d"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:945
 #, python-format
 msgid ", %d skipped"
-msgstr ""
+msgstr ", praleista: %d"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:973
 #: usr/share/mintsysadm/mintsysadm.ui.h:22
 msgid "Active kernel:"
-msgstr ""
+msgstr "Aktyvus branduolys:"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:974
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:986
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1045
 msgid "Unknown"
-msgstr ""
+msgstr "Nežinomas"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:979
 msgid "Tracked series:"
@@ -308,20 +321,20 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:985
 msgid "Versions kept per tracked series:"
-msgstr ""
+msgstr "Kiek versijų paliekama kiekvienai sekamai serijai:"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1007
 msgid "Kernel version"
-msgstr ""
+msgstr "Branduolio versija"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1014
 msgid "Package name"
-msgstr ""
+msgstr "Paketo pavadinimas"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1048
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:436
 msgid "None"
-msgstr ""
+msgstr "Nėra"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1059
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1141
@@ -335,84 +348,88 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1065
 msgid "(manually tracked)"
-msgstr ""
+msgstr "(sekama rankiniu būdu)"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1075
 msgid "Unknown date"
-msgstr ""
+msgstr "Nežinoma data"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1158
 msgid "Long Term Support"
-msgstr ""
+msgstr "Ilgalaikis palaikymas"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1159
 msgid "This is the most stable series. Recommended for most users."
-msgstr ""
+msgstr "Tai yra stabiliausia serija. Rekomenduojama daugumai naudotojų."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1162
 msgid "Hardware Enablement"
-msgstr ""
+msgstr "Aparatinės įrangos įgalinimas"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1163
 msgid "This series is recommended for newer hardware."
-msgstr ""
+msgstr "Ši serija rekomenduojama naujesnei aparatinei įrangai."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1165
 msgid ""
 "This series sometimes provides newer kernels than the HWE series but without "
 "support for proprietary drivers."
 msgstr ""
+"Kartais, ši serija pateikia naujesnius branduolius nei HWE serija, tačiau be "
+"nuosavybinių tvarkyklių palaikymo."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1167
 msgid "This series is not officially supported."
-msgstr ""
+msgstr "Ši serija nėra oficialiai palaikoma."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1177
 msgid "Manually tracked"
-msgstr ""
+msgstr "Sekama rankiniu būdu"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1179
 msgid "Tracked"
-msgstr ""
+msgstr "Sekama"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1205
 #, python-format
 msgid "Installed kernels: %d"
-msgstr ""
+msgstr "Įdiegti branduoliai: %d"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1219
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1280
 msgid "Untrack"
-msgstr ""
+msgstr "Nebesekti"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1223
 msgid "Track"
-msgstr ""
+msgstr "Sekti"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1234
 msgid "Mark as untracked"
-msgstr ""
+msgstr "Žymėti kaip nebesekamą"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1241
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1305
 msgid "Mark as tracked"
-msgstr ""
+msgstr "Žymėti kaip sekamą"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1272
 #, python-format
 msgid "Stop tracking the %s series?"
-msgstr ""
+msgstr "Stabdyti %s serijos sekimą?"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1276
 msgid ""
 "Without tracking, this computer will no longer receive security updates for "
 "this kernel series."
 msgstr ""
+"Nesekant, šis kompiuteris daugiau nebegaus saugumo atnaujinimų šiai "
+"branduolio serijai."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1296
 #, python-format
 msgid "Mark the %s series as tracked?"
-msgstr ""
+msgstr "Žymėti %s seriją kaip sekamą?"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1300
 msgid ""
@@ -420,22 +437,25 @@ msgid ""
 "to ensure that an appropriate metapackage is installed or that kernel "
 "updates are handled another way."
 msgstr ""
+"Bus laikoma, kad ši serija yra sekama rankiniu būdu. Būtent jūsų atsakomybė "
+"yra užtikrinti, kad būtų įdiegtas tinkamas metapaketas arba kad branduolio "
+"atnaujinimai būtų apdorojami kažkokiu kitokiu būdu."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:104
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:285
 #: usr/share/mintsysadm/mintsysadm.ui.h:41
 msgid "Suspend"
-msgstr ""
+msgstr "Pristabdyti"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:105
 #: usr/share/mintsysadm/mintsysadm.ui.h:43
 msgid "Hibernate"
-msgstr ""
+msgstr "Užmigdyti"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:106
 #: usr/share/mintsysadm/mintsysadm.ui.h:45
 msgid "Suspend then hibernate"
-msgstr ""
+msgstr "Pristabdyti, tada užmigdyti"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:107
 #: usr/share/mintsysadm/mintsysadm.ui.h:47
@@ -465,39 +485,39 @@ msgstr ""
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:211
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:223
 msgid "Default"
-msgstr ""
+msgstr "Numatytasis"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:213
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:225
 #, python-format
 msgid "Default — %s"
-msgstr ""
+msgstr "Numatytasis – %s"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:288
 msgid "The kernel does not support suspend."
-msgstr ""
+msgstr "Branduolys nepalaiko pristabdymo."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:292
 msgid "The kernel supports suspend."
-msgstr ""
+msgstr "Branduolys palaiko pristabdymą."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:293
 #, python-format
 msgid "The kernel supports suspend. Method in use: %s."
-msgstr ""
+msgstr "Branduolys palaiko pristabdymą. Naudojamas metodas: %s."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:297
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:298
 msgid "Kernel support"
-msgstr ""
+msgstr "Branduolio palaikymas"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:297
 msgid "The kernel supports hibernation."
-msgstr ""
+msgstr "Branduolys palaiko užmigdymą."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:298
 msgid "The kernel does not support hibernation."
-msgstr ""
+msgstr "Branduolys nepalaiko užmigdymo."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:313
 msgid "Secure Boot"
@@ -517,31 +537,33 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:323
 msgid "Swap"
-msgstr ""
+msgstr "Sukeitimų sritis"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:323
 msgid "No swap partition or swap file is in use."
-msgstr ""
+msgstr "Nenaudojamas joks sukeitimų skaidinys ar sukeitimų failas."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:332
 #, python-format
 msgid "Swap area in %s"
-msgstr ""
+msgstr "Sukeitimų sritis, esanti %s"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:340
 #, python-format
 msgid "The swap area (%(swap)s) is smaller than the memory (%(ram)s)."
-msgstr ""
+msgstr "Sukeitimų sritis (%(swap)s) yra mažesnė nei atmintis (%(ram)s)."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:343
 #, python-format
 msgid ""
 "The swap area (%(swap)s) is at least as large as the memory (%(ram)s)."
 msgstr ""
+"Sukeitimų srities (%(swap)s) dydis bent prilygsta atminties (%(ram)s) "
+"dydžiui."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:347
 msgid "Resume device"
-msgstr ""
+msgstr "Pratęsti įrenginį"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:350
 #, python-format
@@ -589,11 +611,12 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:396
 msgid "No problems detected"
-msgstr ""
+msgstr "Neaptikta jokių problemų"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:396
 msgid "This computer looks ready for the sleep modes above."
 msgstr ""
+"Atrodo, kad šis kompiuteris paruoštas aukščiau esančioms miego veiksenoms."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:409
 msgid "Set as resume device"
@@ -601,7 +624,7 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:434
 msgid "The system could not be asked which sleep modes are available."
-msgstr ""
+msgstr "Nepavyko paklausti sistemos, kurios miego veiksenos yra prieinamos."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:54
 msgid ""
@@ -611,19 +634,19 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:61
 msgid "Full Name"
-msgstr ""
+msgstr "Visas vardas"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:61
 #: usr/share/mintsysadm/mintsysadm.ui.h:4
 #: usr/share/mintsysadm/settings_user.ui.h:1
 msgid "Username"
-msgstr ""
+msgstr "Naudotojo vardas"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:61
 #: usr/lib/linuxmint/mintsysadm/page_users.py:559
 #: usr/share/mintsysadm/mintsysadm.ui.h:3
 msgid "Administrator"
-msgstr ""
+msgstr "Administratorius"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:61
 #: usr/share/mintsysadm/mintsysadm.ui.h:7
@@ -634,28 +657,30 @@ msgstr ""
 #: usr/share/mintsysadm/mintsysadm.ui.h:5
 #: usr/share/mintsysadm/settings_user.ui.h:2
 msgid "Password"
-msgstr ""
+msgstr "Slaptažodis"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:90
 #: usr/lib/linuxmint/mintsysadm/page_users.py:199
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:204
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:582
 msgid "Cancel"
-msgstr ""
+msgstr "Atsisakyti"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:90
 msgid "Add"
-msgstr ""
+msgstr "Pridėti"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:112
 msgid ""
 "Invalid username. Only lowercase letters, numbers, hyphens and underscores "
 "are allowed."
 msgstr ""
+"Netinkamas naudotojo vardas. Leidžiamos tik mažosios raidės, skaitmenys, "
+"brūkšneliai ir pabraukimai."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:116
 msgid "This username is already taken."
-msgstr ""
+msgstr "Šis naudotojo vardas jau užimtas."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:126
 #: usr/lib/linuxmint/mintsysadm/page_users.py:171
@@ -663,82 +688,82 @@ msgstr ""
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:554
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:560
 msgid "The password must be at least 8 characters long."
-msgstr ""
+msgstr "Slaptažodis privalo būti bent 8 simbolių ilgio."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:157
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:533
 msgid "Change Password"
-msgstr ""
+msgstr "Keisti slaptažodį"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:160
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:536
 msgid "New password"
-msgstr ""
+msgstr "Naujas slaptažodis"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:160
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:536
 msgid "Confirm password"
-msgstr ""
+msgstr "Pakartokite slaptažodį"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:165
 #: usr/lib/linuxmint/mintsysadm/page_users.py:246
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:548
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:660
 msgid "Show password"
-msgstr ""
+msgstr "Rodyti slaptažodį"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:194
 msgid "An error occurred. The password was not changed."
-msgstr ""
+msgstr "Įvyko klaida. Slaptažodis nebuvo pakeistas."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:200
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:583
 msgid "Generate a password"
-msgstr ""
+msgstr "Generuoti slaptažodį"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:201
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:584
 msgid "Change"
-msgstr ""
+msgstr "Keisti"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:243
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:657
 msgid "Hide password"
-msgstr ""
+msgstr "Slėpti slaptažodį"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:257
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:681
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:682
 msgid "Passwords do not match"
-msgstr ""
+msgstr "Slaptažodžiai nesutampa"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:321
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:105
 msgid "Browse for more pictures..."
-msgstr ""
+msgstr "Naršyti daugiau paveikslų..."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:349
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:110
 msgid "Remove picture"
-msgstr ""
+msgstr "Šalinti paveikslą"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:472
 msgid "Never"
-msgstr ""
+msgstr "Niekada"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:483
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:184
 msgid "No password set"
-msgstr ""
+msgstr "Slaptažodis nenustatytas"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:485
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:186
 msgid "Set at login"
-msgstr ""
+msgstr "Nustatyti prisijungimo metu"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:499
 msgid "This user is currently logged in."
-msgstr ""
+msgstr "Šis naudotojas šiuo metu yra prisijungęs."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:506
 msgid ""
@@ -752,19 +777,21 @@ msgid ""
 "Are you sure you want to permanently delete %s and all the files associated "
 "with this user?"
 msgstr ""
+"Ar tikrai norite visam laikui ištrinti %s ir visus su šiuo naudotoju "
+"susietus failus?"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:67
 #: usr/share/mintsysadm/settings_user.ui.h:3
 msgid "Account Details"
-msgstr ""
+msgstr "Paskyros informacija"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:100
 msgid "Take a photo..."
-msgstr ""
+msgstr "Fotografuoti..."
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:202
 msgid "Take a Picture"
-msgstr ""
+msgstr "Fotografuoti"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:205
 msgid "Capture"
@@ -772,7 +799,7 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:228
 msgid "Accessing the webcam..."
-msgstr ""
+msgstr "Gaunama prieiga prie kameros..."
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:249
 msgid "Mirror Picture"
@@ -780,39 +807,39 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:256
 msgid "Zoom:"
-msgstr ""
+msgstr "Mastelis:"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:329
 msgid "The webcam couldn't be accessed."
-msgstr ""
+msgstr "Nepavyko gauti prieigos prie kameros."
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:536
 msgid "Current password"
-msgstr ""
+msgstr "Dabartinis slaptažodis"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:628
 msgid "Wrong password"
-msgstr ""
+msgstr "Neteisingas slaptažodis"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:632
 msgid "Internal Error"
-msgstr ""
+msgstr "Vidinė klaida"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:648
 msgid "An error occurred. Your password was not changed."
-msgstr ""
+msgstr "Įvyko klaida. Jūsų slaptažodis nebuvo pakeistas."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:2
 msgid "Add a new user..."
-msgstr ""
+msgstr "Pridėti naują naudotoją..."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:6
 msgid "Last Login"
-msgstr ""
+msgstr "Paskutinis prisijungimas"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:8
 msgid "Remove this user..."
-msgstr ""
+msgstr "Šalinti šį naudotoją..."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:9
 msgid "Boot menu"
@@ -820,12 +847,13 @@ msgstr ""
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:10
 msgid "Show the menu"
-msgstr ""
+msgstr "Rodyti meniu"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:11
 msgid ""
 "The menu will always be shown if multiple operating systems are installed."
 msgstr ""
+"Meniu bus rodomas visada, jei yra įdiegtos kelios operacinės sistemos."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:12
 msgid "Delay before booting the default selection (seconds)"
@@ -837,11 +865,11 @@ msgstr ""
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:14
 msgid "0"
-msgstr ""
+msgstr "0"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:15
 msgid "Remember the last selected choice as the default"
-msgstr ""
+msgstr "Prisiminti paskutinį pasirinktą pasirinkimą kaip numatytąjį"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:16
 msgid "Boot parameters"
@@ -849,21 +877,25 @@ msgstr ""
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:17
 msgid "The computer booted with the following parameters:"
-msgstr ""
+msgstr "Kompiuteris pasileido naudodamas šiuos parametrus:"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:18
 msgid ""
 "In addition to the system configuration you can set your own parameters in "
 "the list below"
 msgstr ""
+"Papildomai prie sistemos konfigūracijos galite žemiau esančiame sąraše "
+"nustatyti nuosavus parametrus"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:19
 msgid "Press Save and reboot the computer for changes to take effect."
 msgstr ""
+"Paspauskite „Įrašyti“ ir paleiskite kompiuterį iš naujo, kad pakeitimai "
+"įsigaliotų."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:20
 msgid "Save"
-msgstr ""
+msgstr "Įrašyti"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:21
 msgid "Boot Menu"
@@ -871,7 +903,7 @@ msgstr ""
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:23
 msgid "Kernel series"
-msgstr ""
+msgstr "Branduolio serija"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:24
 msgid ""
@@ -881,19 +913,19 @@ msgstr ""
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:26
 msgid "View all kernels"
-msgstr ""
+msgstr "Rodyti visus branduolius"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:27
 msgid "Automatic cleanup"
-msgstr ""
+msgstr "Automatinis išvalymas"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:28
 msgid "Cleanup runs weekly."
-msgstr ""
+msgstr "Išvalymas vykdomas kas savaitę."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:29
 msgid "Remove older kernels automatically"
-msgstr ""
+msgstr "Automatiškai šalinti senesnius branduolius"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:30
 msgid "Number of installed kernels to keep in each tracked series"
@@ -905,23 +937,25 @@ msgstr ""
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:32
 msgid "History"
-msgstr ""
+msgstr "Istorija"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:33
 msgid "Clean up now"
-msgstr ""
+msgstr "Išvalyti dabar"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:34
 msgid "Kernels"
-msgstr ""
+msgstr "Branduoliai"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:35
 msgid "Environment variables"
-msgstr ""
+msgstr "Aplinkos kintamieji"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:36
 msgid "Set system-wide environment variables using the NAME=VALUE format."
 msgstr ""
+"Nustatykite sistemos masto aplinkos kintamuosius naudodami formatą "
+"PAVADINIMAS=REIKŠMĖ."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:37
 msgid "Log out and log back in for changes to take effect."
@@ -933,69 +967,78 @@ msgstr ""
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:39
 msgid "Allowed sleep modes"
-msgstr ""
+msgstr "Leidžiamos miego veiksenos"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:40
 msgid "Choose the sleep modes you want to allow."
-msgstr ""
+msgstr "Pasirinkite, kurias miego veiksenas norite leisti."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:42
 msgid ""
 "Keeps the session in memory (RAM). The computer is still running but uses "
 "only a bit of power."
 msgstr ""
+"Laiko seansą atmintyje (OA). Kompiuteris ir toliau veikia, bet naudoja tik "
+"šiek tiek elektros energijos."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:44
 msgid "Saves the session to disk (Swap). Shuts down the computer."
-msgstr ""
+msgstr "Įrašo seansą į diską (sukeitimų sritį). Išjungia kompiuterį."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:46
 msgid ""
 "Suspends for a while (systemd decides how long, based on battery power), "
 "then hibernates."
 msgstr ""
+"Valandėlei pristabdo (systemd, remdamasi baterijos įkrova, sprendžia kuriam "
+"laikui), o tada užmigdo."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:48
 msgid "Suspends but also saves the session to disk (Swap)."
-msgstr ""
+msgstr "Pristabdo, bet tuo pačiu įrašo seansą į diską (sukeitimų sritį)."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:49
 msgid "Suspend method"
-msgstr ""
+msgstr "Pristabdymo metodas"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:50
 msgid ""
 "This is the method used to suspend the computer. Only the methods offered by "
 "your BIOS/firmware can be chosen."
 msgstr ""
+"Tai yra kompiuterio pristabdymui naudojamas metodas. Gali būti pasirinkti "
+"tik jūsų BIOS/programinės aparatinės įrangos siūlomi metodai."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:51
 msgid "Hibernation method"
-msgstr ""
+msgstr "Užmigdymo metodas"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:52
 msgid "This is method used to power off the computer during hibernation."
 msgstr ""
+"Tai yra metodas, kuris naudojamas išjungti kompiuterį užmigdymo metu."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:53
 msgid "Current state"
-msgstr ""
+msgstr "Dabartine būsena"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:54
 msgid "Fix any detected issues to make allowed sleep modes available."
 msgstr ""
+"Ištaisykite visas aptiktas problemas, kad padarytumėte leidžiamas miego "
+"veiksenas prieinamomis."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:55
 msgid "Available sleep modes"
-msgstr ""
+msgstr "Prieinamos miego veiksenos"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:56
 msgid "These sleep modes should work right now."
-msgstr ""
+msgstr "Šiuo metu turėtų veikti šios miego veiksenos."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:57
 msgid "Sleep Modes"
-msgstr ""
+msgstr "Miego veiksenos"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:59
 msgid "Updating the boot menu"

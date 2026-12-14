@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-10-26 13:35+0000\n"
-"PO-Revision-Date: 2026-11-01 10:40+0000\n"
+"PO-Revision-Date: 2026-12-06 10:27+0000\n"
 "Last-Translator: Marek Hladík <mhladik@seznam.cz>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: generate_desktop_files:26 generate_desktop_files:74
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:99
@@ -62,7 +62,7 @@ msgstr "uživatelé;účty"
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:123
 msgid "Add a boot argument"
-msgstr "Přidat argument spouštění"
+msgstr "Přidat parametr spouštění"
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:123
 msgid "If the argument is not recognized by the kernel it will be ignored."
@@ -173,7 +173,7 @@ msgstr "Aktivní"
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:315
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:484
 msgid "Active, protected"
-msgstr "Aktivní, chráněný"
+msgstr "Aktivní, chráněné"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:301
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:323
@@ -185,7 +185,7 @@ msgstr "Nainstalované"
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:321
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:490
 msgid "Installed, protected"
-msgstr ""
+msgstr "Instalováno, uchovávané"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:306
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:326
@@ -274,7 +274,7 @@ msgid ""
 "Starting kernel cleanup...\n"
 "\n"
 msgstr ""
-"Spouští se čištění jádra…\n"
+"Spouští se čištění jader…\n"
 "\n"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:753
@@ -310,7 +310,7 @@ msgstr "Aktivní jádro:"
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:986
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1045
 msgid "Unknown"
-msgstr "Neznámý"
+msgstr "Neznámé"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:979
 msgid "Tracked series:"
@@ -322,107 +322,111 @@ msgstr "Verze uchovávané pro každou sledovanou řadu:"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1007
 msgid "Kernel version"
-msgstr ""
+msgstr "Verze jádra"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1014
 msgid "Package name"
-msgstr ""
+msgstr "Název balíčku"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1048
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:436
 msgid "None"
-msgstr ""
+msgstr "Žádné"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1059
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1141
 msgid "LTS"
-msgstr ""
+msgstr "LTS"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1063
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1145
 msgid "Edge"
-msgstr ""
+msgstr "Edge"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1065
 msgid "(manually tracked)"
-msgstr ""
+msgstr "(ručně sledováno)"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1075
 msgid "Unknown date"
-msgstr ""
+msgstr "Neznámé datum"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1158
 msgid "Long Term Support"
-msgstr ""
+msgstr "Dlouhodobá podpora (LTS)"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1159
 msgid "This is the most stable series. Recommended for most users."
-msgstr ""
+msgstr "Toto je nejstabilnější řada. Doporučeno pro většinu uživatelů."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1162
 msgid "Hardware Enablement"
-msgstr ""
+msgstr "Podpora nového hardwaru (HWE)"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1163
 msgid "This series is recommended for newer hardware."
-msgstr ""
+msgstr "Tato řada je doporučena pro novější hardware."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1165
 msgid ""
 "This series sometimes provides newer kernels than the HWE series but without "
 "support for proprietary drivers."
 msgstr ""
+"Tato řada někdy nabízí novější jádra než řada HWE, avšak bez podpory "
+"proprietárních ovladačů."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1167
 msgid "This series is not officially supported."
-msgstr ""
+msgstr "Tato řada není oficiálně podporována."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1177
 msgid "Manually tracked"
-msgstr ""
+msgstr "Ručně sledováno"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1179
 msgid "Tracked"
-msgstr ""
+msgstr "Sledováno"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1205
 #, python-format
 msgid "Installed kernels: %d"
-msgstr ""
+msgstr "Nainstalovaná jádra: %d"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1219
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1280
 msgid "Untrack"
-msgstr ""
+msgstr "Nesledovat"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1223
 msgid "Track"
-msgstr ""
+msgstr "Sledovat"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1234
 msgid "Mark as untracked"
-msgstr ""
+msgstr "Označit jako nesledované"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1241
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1305
 msgid "Mark as tracked"
-msgstr ""
+msgstr "Označit jako sledované"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1272
 #, python-format
 msgid "Stop tracking the %s series?"
-msgstr ""
+msgstr "Přestat sledovat řadu %s?"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1276
 msgid ""
 "Without tracking, this computer will no longer receive security updates for "
 "this kernel series."
 msgstr ""
+"Bez sledování nebude tento počítač nadále dostávat bezpečnostní aktualizace "
+"pro tuto řadu jádra."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1296
 #, python-format
 msgid "Mark the %s series as tracked?"
-msgstr ""
+msgstr "Označit řadu %s jako sledovanou?"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1300
 msgid ""
@@ -430,147 +434,158 @@ msgid ""
 "to ensure that an appropriate metapackage is installed or that kernel "
 "updates are handled another way."
 msgstr ""
+"Tato řada bude považována za ručně sledovanou. Je vaší odpovědností zajistit "
+"instalaci příslušného metabalíčku, nebo zajistit správu aktualizací jádra "
+"jiným způsobem."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:104
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:285
 #: usr/share/mintsysadm/mintsysadm.ui.h:41
 msgid "Suspend"
-msgstr ""
+msgstr "Uspat do paměti"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:105
 #: usr/share/mintsysadm/mintsysadm.ui.h:43
 msgid "Hibernate"
-msgstr ""
+msgstr "Hibernovat"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:106
 #: usr/share/mintsysadm/mintsysadm.ui.h:45
 msgid "Suspend then hibernate"
-msgstr ""
+msgstr "Uspat a následně hibernovat"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:107
 #: usr/share/mintsysadm/mintsysadm.ui.h:47
 msgid "Hybrid sleep"
-msgstr ""
+msgstr "Hybridní uspání"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:130
 msgid "Suspend-to-idle (s2idle)"
-msgstr ""
+msgstr "Lehké uspání (s-2-idle)"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:131
 msgid "Suspend-to-RAM (S3)"
-msgstr ""
+msgstr "Hluboké uspání (S3)"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:132
 msgid "Shallow (S1)"
-msgstr ""
+msgstr "Minimální uspání (S1)"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:146
 msgid "Platform (the firmware powers off)"
-msgstr ""
+msgstr "Platforma (firmware vypne napájení)"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:147
 msgid "Shutdown (the kernel powers off)"
-msgstr ""
+msgstr "Standardní vypnutí"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:211
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:223
 msgid "Default"
-msgstr ""
+msgstr "Výchozí"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:213
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:225
 #, python-format
 msgid "Default — %s"
-msgstr ""
+msgstr "Výchozí - %s"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:288
 msgid "The kernel does not support suspend."
-msgstr ""
+msgstr "Jádro nepodporuje režim spánku."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:292
 msgid "The kernel supports suspend."
-msgstr ""
+msgstr "Jádro podporuje režim spánku."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:293
 #, python-format
 msgid "The kernel supports suspend. Method in use: %s."
-msgstr ""
+msgstr "Jádro podporuje režim spánku. Použitá metoda: %s."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:297
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:298
 msgid "Kernel support"
-msgstr ""
+msgstr "Podpora jádra"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:297
 msgid "The kernel supports hibernation."
-msgstr ""
+msgstr "Jádro podporuje hibernaci."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:298
 msgid "The kernel does not support hibernation."
-msgstr ""
+msgstr "Jádro nepodporuje hibernaci."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:313
 msgid "Secure Boot"
-msgstr ""
+msgstr "Secure Boot"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:315
 msgid "Secure Boot is enabled and the kernel lockdown prevents hibernation."
 msgstr ""
+"Funkce Secure Boot je povolena a režim uzamčení jádra (kernel lockdown) "
+"brání hibernaci."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:317
 msgid "Secure Boot is enabled but the kernel lockdown is not active."
 msgstr ""
+"Funkce Secure Boot je povolena, ale režim uzamčení jádra (kernel lockdown) "
+"není aktivní."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:318
 msgid "Secure Boot is disabled."
-msgstr ""
+msgstr "Secure Boot je zakázán."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:323
 msgid "Swap"
-msgstr ""
+msgstr "Odkládání na disk (swap)"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:323
 msgid "No swap partition or swap file is in use."
-msgstr ""
+msgstr "Není použit žádný odkládací oddíl ani soubor."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:332
 #, python-format
 msgid "Swap area in %s"
-msgstr ""
+msgstr "Odkládací oblast v %s"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:340
 #, python-format
 msgid "The swap area (%(swap)s) is smaller than the memory (%(ram)s)."
-msgstr ""
+msgstr "Odkládací prostor (%(swap)s) je menší než operační paměť (%(ram)s)."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:343
 #, python-format
 msgid ""
 "The swap area (%(swap)s) is at least as large as the memory (%(ram)s)."
 msgstr ""
+"Odkládací oblast (%(swap)s) je přinejmenším stejně velká jako operační paměť "
+"(%(ram)s)."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:347
 msgid "Resume device"
-msgstr ""
+msgstr "Obnovit zařízení"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:350
 #, python-format
 msgid "The resume device will be set to %s upon reboot."
-msgstr ""
+msgstr "Zařízení pro obnovení bude po restartu nastaveno na %s."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:354
 #, python-format
 msgid ""
 "The boot arguments (%s) do not match any swap partition or swap file in use."
 msgstr ""
+"Parametry pro zavedení systému (%s) neodpovídají žádnému používanému "
+"odkládacímu oddílu ani odkládacímu souboru."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:358
 msgid "The noresume kernel argument is set, which prevents hibernation."
-msgstr ""
+msgstr "Je nastaven parametr jádra „noresume“, což znemožňuje hibernaci."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:362
 msgid "No resume device is set."
-msgstr ""
+msgstr "Není nastaveno žádné zařízení pro obnovení."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:379
 #, python-format
@@ -578,6 +593,8 @@ msgid ""
 "The resume offset (%(current)d) does not match the start of %(path)s "
 "(%(expected)d)."
 msgstr ""
+"Offset pro obnovení (%(current)d) neodpovídá začátku souboru %(path)s "
+"(%(expected)d)."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:381
 #, python-format
@@ -585,87 +602,96 @@ msgid ""
 "The resume device (%(major)d:%(minor)d) does not match any swap partition or "
 "swap file in use."
 msgstr ""
+"Zařízení pro obnovení (%(major)d:%(minor)d) neodpovídá žádnému používanému "
+"odkládacímu (swap) oddílu ani souboru."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:385
 #, python-format
 msgid ""
 "The resume device is set to the swap file %(path)s (offset %(offset)d)."
 msgstr ""
+"Zařízení pro obnovení je nastaveno na odkládací soubor %(path)s (s offsetem "
+"%(offset)d)."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:387
 #, python-format
 msgid "The resume device is set to %s."
-msgstr ""
+msgstr "Zařízení pro obnovení je nastaveno na %s."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:396
 msgid "No problems detected"
-msgstr ""
+msgstr "Nebyly zjištěny žádné problémy"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:396
 msgid "This computer looks ready for the sleep modes above."
 msgstr ""
+"Vypadá to, že tento počítač je připraven na výše uvedené režimy spánku."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:409
 msgid "Set as resume device"
-msgstr ""
+msgstr "Nastavit jako zařízení pro obnovení"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:434
 msgid "The system could not be asked which sleep modes are available."
-msgstr ""
+msgstr "Systému nebylo možné položit dotaz, které režimy spánku umožňuje."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:54
 msgid ""
 "A password is needed to encrypt the home directory. Make sure to communicate "
 "it to the user."
 msgstr ""
+"Pro šifrování domovského adresáře je potřeba heslo. Nezapomeňte jej "
+"uživateli sdělit."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:61
 msgid "Full Name"
-msgstr ""
+msgstr "Celé jméno"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:61
 #: usr/share/mintsysadm/mintsysadm.ui.h:4
 #: usr/share/mintsysadm/settings_user.ui.h:1
 msgid "Username"
-msgstr ""
+msgstr "Uživatelské jméno"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:61
 #: usr/lib/linuxmint/mintsysadm/page_users.py:559
 #: usr/share/mintsysadm/mintsysadm.ui.h:3
 msgid "Administrator"
-msgstr ""
+msgstr "Administrátor"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:61
 #: usr/share/mintsysadm/mintsysadm.ui.h:7
 msgid "Encrypted Home Directory"
-msgstr ""
+msgstr "Šifrovat domovskou složku"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:61
 #: usr/share/mintsysadm/mintsysadm.ui.h:5
 #: usr/share/mintsysadm/settings_user.ui.h:2
 msgid "Password"
-msgstr ""
+msgstr "Heslo"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:90
 #: usr/lib/linuxmint/mintsysadm/page_users.py:199
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:204
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:582
 msgid "Cancel"
-msgstr ""
+msgstr "Zrušit"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:90
 msgid "Add"
-msgstr ""
+msgstr "Přidat"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:112
 msgid ""
 "Invalid username. Only lowercase letters, numbers, hyphens and underscores "
 "are allowed."
 msgstr ""
+"Neplatné uživatelské jméno. Povoleny jsou pouze malá písmena, číslice, "
+"pomlčka a podtržítko."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:116
 msgid "This username is already taken."
-msgstr ""
+msgstr "Toto uživatelské jméno je již použité."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:126
 #: usr/lib/linuxmint/mintsysadm/page_users.py:171
@@ -673,88 +699,90 @@ msgstr ""
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:554
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:560
 msgid "The password must be at least 8 characters long."
-msgstr ""
+msgstr "Heslo musí být dlouhé alespoň 8 znaků."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:157
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:533
 msgid "Change Password"
-msgstr ""
+msgstr "Změna hesla"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:160
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:536
 msgid "New password"
-msgstr ""
+msgstr "Nové heslo"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:160
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:536
 msgid "Confirm password"
-msgstr ""
+msgstr "Potvrzení hesla"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:165
 #: usr/lib/linuxmint/mintsysadm/page_users.py:246
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:548
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:660
 msgid "Show password"
-msgstr ""
+msgstr "Zobrazit heslo"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:194
 msgid "An error occurred. The password was not changed."
-msgstr ""
+msgstr "Došlo k chybě. Heslo nebylo změněno."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:200
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:583
 msgid "Generate a password"
-msgstr ""
+msgstr "Vygenerovat heslo"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:201
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:584
 msgid "Change"
-msgstr ""
+msgstr "Změnit"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:243
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:657
 msgid "Hide password"
-msgstr ""
+msgstr "Skrýt heslo"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:257
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:681
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:682
 msgid "Passwords do not match"
-msgstr ""
+msgstr "Hesla se neshodují"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:321
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:105
 msgid "Browse for more pictures..."
-msgstr ""
+msgstr "Procházet další obrázky…"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:349
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:110
 msgid "Remove picture"
-msgstr ""
+msgstr "Odstranit obrázek"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:472
 msgid "Never"
-msgstr ""
+msgstr "Nikdy"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:483
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:184
 msgid "No password set"
-msgstr ""
+msgstr "Heslo není nastaveno"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:485
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:186
 msgid "Set at login"
-msgstr ""
+msgstr "Nastavit při přihlášení"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:499
 msgid "This user is currently logged in."
-msgstr ""
+msgstr "Tento uživatel je právě přihlášen."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:506
 msgid ""
 "The user's home directory is encrypted. To preserve access to the encrypted "
 "directory, only the user should change this password."
 msgstr ""
+"Domovská složka uživatele je šifrovaná. Aby byl zachován přístup k této "
+"šifrované složce, měl by heslo měnit pouze sám uživatel."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:521
 #, python-format
@@ -762,67 +790,68 @@ msgid ""
 "Are you sure you want to permanently delete %s and all the files associated "
 "with this user?"
 msgstr ""
+"Opravdu chcete trvale smazat %s a všechny soubory spojené s tímto uživatelem?"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:67
 #: usr/share/mintsysadm/settings_user.ui.h:3
 msgid "Account Details"
-msgstr ""
+msgstr "Detaily účtu"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:100
 msgid "Take a photo..."
-msgstr ""
+msgstr "Pořízení fotografie…"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:202
 msgid "Take a Picture"
-msgstr ""
+msgstr "Pořídit snímek"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:205
 msgid "Capture"
-msgstr ""
+msgstr "Zachytit"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:228
 msgid "Accessing the webcam..."
-msgstr ""
+msgstr "Přístup k webkameře…"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:249
 msgid "Mirror Picture"
-msgstr ""
+msgstr "Zrcadlový obraz"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:256
 msgid "Zoom:"
-msgstr ""
+msgstr "Zvětšení:"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:329
 msgid "The webcam couldn't be accessed."
-msgstr ""
+msgstr "Přístup k webkameře nebylo možné získat."
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:536
 msgid "Current password"
-msgstr ""
+msgstr "Aktuální heslo"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:628
 msgid "Wrong password"
-msgstr ""
+msgstr "Chybné heslo"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:632
 msgid "Internal Error"
-msgstr ""
+msgstr "Vnitřní chyba"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:648
 msgid "An error occurred. Your password was not changed."
-msgstr ""
+msgstr "Došlo k chybě. Heslo nebylo změněno."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:2
 msgid "Add a new user..."
-msgstr ""
+msgstr "Přidat nového uživatele…"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:6
 msgid "Last Login"
-msgstr ""
+msgstr "Poslední přihlášení"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:8
 msgid "Remove this user..."
-msgstr ""
+msgstr "Odebrat tohoto uživatele…"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:9
 msgid "Boot menu"
@@ -844,11 +873,13 @@ msgstr "Prodleva před spuštěním výchozí volby (v sekundách)"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:13
 msgid "Set the delay to -1 if you want the menu to show indefinitely."
-msgstr "Prodleva před spuštěním výchozí volby (v sekundách)"
+msgstr ""
+"Nastavte prodlevu na -1, pokud chcete, aby se nabídka zobrazovala neomezeně "
+"dlouho."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:14
 msgid "0"
-msgstr ""
+msgstr "0"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:15
 msgid "Remember the last selected choice as the default"
@@ -885,131 +916,143 @@ msgstr "Nabídka spouštění"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:23
 msgid "Kernel series"
-msgstr ""
+msgstr "Řady jader"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:24
 msgid ""
 "No kernel series are tracked. This computer may not receive kernel security "
 "updates.\n"
 msgstr ""
+"Nejsou sledovány žádné řady jádra. Tento počítač možná nebude dostávat "
+"bezpečnostní aktualizace jádra.\n"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:26
 msgid "View all kernels"
-msgstr ""
+msgstr "Zobrazit všechna jádra"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:27
 msgid "Automatic cleanup"
-msgstr ""
+msgstr "Automatické čistění"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:28
 msgid "Cleanup runs weekly."
-msgstr ""
+msgstr "Úklid probíhá každý týden."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:29
 msgid "Remove older kernels automatically"
-msgstr ""
+msgstr "Automaticky odstraňovat starší jádra"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:30
 msgid "Number of installed kernels to keep in each tracked series"
 msgstr ""
+"Počet nainstalovaných jader, která mají být zachována v každé sledované řadě"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:31
 msgid "The active kernel and tracked metapackages are always protected."
-msgstr ""
+msgstr "Aktivní jádro a sledované metabalíčky jsou vždy chráněny."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:32
 msgid "History"
-msgstr ""
+msgstr "Historie"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:33
 msgid "Clean up now"
-msgstr ""
+msgstr "Vyčistit hned"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:34
 msgid "Kernels"
-msgstr ""
+msgstr "Jádra"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:35
 msgid "Environment variables"
-msgstr ""
+msgstr "Proměnné prostředí"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:36
 msgid "Set system-wide environment variables using the NAME=VALUE format."
-msgstr ""
+msgstr "Systémové proměnné prostředí nastavte pomocí formátu NÁZEV=HODNOTA."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:37
 msgid "Log out and log back in for changes to take effect."
-msgstr ""
+msgstr "Odhlaste se a znovu se přihlaste, aby se změny projevily."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:38
 msgid "Environment Variables"
-msgstr ""
+msgstr "Proměnné prostředí"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:39
 msgid "Allowed sleep modes"
-msgstr ""
+msgstr "Povolené režimy spánku"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:40
 msgid "Choose the sleep modes you want to allow."
-msgstr ""
+msgstr "Vyberte režimy spánku, které chcete povolit."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:42
 msgid ""
 "Keeps the session in memory (RAM). The computer is still running but uses "
 "only a bit of power."
 msgstr ""
+"Uchovává relaci v paměti (RAM). Počítač zůstává zapnutý, ale spotřebovává "
+"jen minimum energie."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:44
 msgid "Saves the session to disk (Swap). Shuts down the computer."
-msgstr ""
+msgstr "Uloží relaci na disk (odkládací prostor swap) a vypne počítač."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:46
 msgid ""
 "Suspends for a while (systemd decides how long, based on battery power), "
 "then hibernates."
 msgstr ""
+"Na určitou dobu přejde do režimu pozastavení (délku určuje systemd na "
+"základě stavu baterie) a poté přejde do režimu hibernace."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:48
 msgid "Suspends but also saves the session to disk (Swap)."
 msgstr ""
+"Pozastaví činnost, ale zároveň uloží relaci na disk (odkládací prostor swap)."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:49
 msgid "Suspend method"
-msgstr ""
+msgstr "Metoda pozastavení (suspend)"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:50
 msgid ""
 "This is the method used to suspend the computer. Only the methods offered by "
 "your BIOS/firmware can be chosen."
 msgstr ""
+"Toto je metoda použitá k uspání počítače. Lze zvolit pouze metody, které "
+"nabízí váš BIOS/firmware."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:51
 msgid "Hibernation method"
-msgstr ""
+msgstr "Metoda hibernace"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:52
 msgid "This is method used to power off the computer during hibernation."
-msgstr ""
+msgstr "Toto je metoda používaná k vypnutí počítače během hibernace."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:53
 msgid "Current state"
-msgstr ""
+msgstr "Současný stav"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:54
 msgid "Fix any detected issues to make allowed sleep modes available."
 msgstr ""
+"Opravte veškeré zjištěné problémy, aby byly k dispozici povolené režimy "
+"spánku."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:55
 msgid "Available sleep modes"
-msgstr ""
+msgstr "Dostupné režimy spánku"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:56
 msgid "These sleep modes should work right now."
-msgstr ""
+msgstr "Tyto režimy spánku by měly fungovat už teď."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:57
 msgid "Sleep Modes"
-msgstr ""
+msgstr "Režimy spánku"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:59
 msgid "Updating the boot menu"

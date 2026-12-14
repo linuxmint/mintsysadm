@@ -8,14 +8,15 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-10-26 13:35+0000\n"
-"PO-Revision-Date: 2025-12-23 18:48+0000\n"
+"PO-Revision-Date: 2026-12-02 11:31+0000\n"
 "Last-Translator: Piet Coppens <Unknown>\n"
 "Language-Team: Esperanto <eo@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:50+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
+"Language: eo\n"
 
 #: generate_desktop_files:26 generate_desktop_files:74
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:99
@@ -33,30 +34,32 @@ msgid ""
 "system;administration;boot;grub;kernel;environment;variables;sleep;suspend;hi"
 "bernate;hybrid;swap;resume"
 msgstr ""
+"sistemo;administrado;praŝargo;grub;kerno;medio;variabloj;dormeto;prokrasti;pa"
+"sivumigi;hibrida;permuto;daŭrigi"
 
 #: generate_desktop_files:36
 msgid "Account details"
-msgstr ""
+msgstr "Kontaj detaloj"
 
 #: generate_desktop_files:36
 msgid "User account and password"
-msgstr ""
+msgstr "Uzantokonto kaj -pasvorto"
 
 #: generate_desktop_files:36
 msgid "user;account;password;avatar"
-msgstr ""
+msgstr "uzanto;konto;pasvorto;avataro"
 
 #: generate_desktop_files:47 usr/share/mintsysadm/mintsysadm.ui.h:1
 msgid "Users"
-msgstr ""
+msgstr "Uzantoj"
 
 #: generate_desktop_files:47
 msgid "Add or remove users"
-msgstr ""
+msgstr "Aldoni aŭ forigi uzantojn"
 
 #: generate_desktop_files:47
 msgid "users;accounts"
-msgstr ""
+msgstr "uzantoj;kontoj"
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:123
 msgid "Add a boot argument"
@@ -69,11 +72,11 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:138
 msgid "Add an environment variable"
-msgstr ""
+msgstr "Aldoni medivariablon"
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:138
 msgid "Enter the variable in NAME=VALUE format."
-msgstr ""
+msgstr "Enigi la variablon en NOMO=VALORO-formo."
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:167
 msgid "Quit"
@@ -114,11 +117,11 @@ msgstr "Praŝargaj argumentoj ne povas enteni spacetojn."
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:353
 msgid "Environment variables must use the NAME=VALUE format."
-msgstr ""
+msgstr "Medivariabloj uzu la NOMO=VALORO-formon."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:247
 msgid "All kernels"
-msgstr ""
+msgstr "Ĉiuj kernoj"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:253
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:760
@@ -131,100 +134,100 @@ msgstr "Fermi"
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:437
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:498
 msgid "Protect"
-msgstr ""
+msgstr "Protekti"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:259
 msgid "Protected kernels are never removed during cleanup."
-msgstr ""
+msgstr "Protektitaj kernoj estas neniam forigitaj dum senrubigo."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:262
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:434
 msgid "Install"
-msgstr ""
+msgstr "Instali"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:270
 msgid "Series"
-msgstr ""
+msgstr "Serioj"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:272
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:284
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:298
 msgid "All"
-msgstr ""
+msgstr "Ĉiuj"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:282
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:374
 msgid "Flavor"
-msgstr ""
+msgstr "Gusto"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:296
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:375
 msgid "Status"
-msgstr ""
+msgstr "Stato"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:299
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:317
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:486
 msgid "Active"
-msgstr ""
+msgstr "Aktive"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:300
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:315
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:484
 msgid "Active, protected"
-msgstr ""
+msgstr "Aktive, protektite"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:301
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:323
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:492
 msgid "Installed"
-msgstr ""
+msgstr "Instalite"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:304
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:321
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:490
 msgid "Installed, protected"
-msgstr ""
+msgstr "Instalite, protektite"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:306
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:326
 msgid "Available"
-msgstr ""
+msgstr "Disponeble"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:373
 msgid "Version"
-msgstr ""
+msgstr "Versio"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:384
 msgid "Links"
-msgstr ""
+msgstr "Ligiloj"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:386
 msgid "Bug reports"
-msgstr ""
+msgstr "Cimraportoj"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:392
 msgid "Changelog"
-msgstr ""
+msgstr "Ŝanĝoprotokolo"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:434
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:622
 msgid "Remove"
-msgstr ""
+msgstr "Forigi"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:437
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:496
 msgid "Unprotect"
-msgstr ""
+msgstr "Malprotekti"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:606
 msgid "This kernel cannot be removed."
-msgstr ""
+msgstr "Ne eblas forigi ĉi tiun kernon."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:616
 #, python-format
 msgid "Remove kernel %s?"
-msgstr ""
+msgstr "Ĉu forigi kernon %s?"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:619
 #, python-format
@@ -232,43 +235,49 @@ msgid ""
 "The following packages will be removed:\n"
 "%s"
 msgstr ""
+"La sekvaj pakoj estos forigitaj:\n"
+"%s"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:646
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:665
 msgid "There are no older kernels to remove."
-msgstr ""
+msgstr "Ne estas forigotaj malnovaj kernoj."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:682
 msgid "Remove older kernels?"
-msgstr ""
+msgstr "Ĉu forigi malnovajn kernojn?"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:687
 msgid ""
 "The following packages will be removed. The active kernel and tracked "
 "metapackages are protected."
 msgstr ""
+"La sekvaj pakoj estos forigitaj. La aktiva kerno kaj sekvataj metapakoj "
+"estas protektitaj."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:700
 msgid "Packages to keep"
-msgstr ""
+msgstr "Gardotaj pakoj"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:705
 msgid "Packages to remove"
-msgstr ""
+msgstr "Forigotaj pakoj"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:709
 msgid "Clean up"
-msgstr ""
+msgstr "Senrubigi"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:720
 msgid "Cleaning up kernels"
-msgstr ""
+msgstr "Senrubigo de kernoj"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:744
 msgid ""
 "Starting kernel cleanup...\n"
 "\n"
 msgstr ""
+"Starto de kerna senrubigo...\n"
+"\n"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:753
 #: usr/share/mintsysadm/mintsysadm.ui.h:61
@@ -278,144 +287,149 @@ msgstr "Rezulto:"
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:866
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:872
 msgid "Kernel cleanup history"
-msgstr ""
+msgstr "Historio de kerna senrubigo"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:867
 msgid "No cleanup has run yet."
-msgstr ""
+msgstr "Senrubigo ankoraŭ ne ruliĝis."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:943
 #, python-format
 msgid "%d packages removed"
-msgstr ""
+msgstr "%d pakoj forigitaj"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:945
 #, python-format
 msgid ", %d skipped"
-msgstr ""
+msgstr ", %d preterlasite"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:973
 #: usr/share/mintsysadm/mintsysadm.ui.h:22
 msgid "Active kernel:"
-msgstr ""
+msgstr "Aktiva kerno:"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:974
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:986
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1045
 msgid "Unknown"
-msgstr ""
+msgstr "Nekonate"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:979
 msgid "Tracked series:"
-msgstr ""
+msgstr "Sekvataj serioj:"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:985
 msgid "Versions kept per tracked series:"
-msgstr ""
+msgstr "Versioj garditaj laŭ sekvataj serioj:"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1007
 msgid "Kernel version"
-msgstr ""
+msgstr "Kerna versio"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1014
 msgid "Package name"
-msgstr ""
+msgstr "Paknomo"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1048
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:436
 msgid "None"
-msgstr ""
+msgstr "Neniu"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1059
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1141
 msgid "LTS"
-msgstr ""
+msgstr "LTS"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1063
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1145
 msgid "Edge"
-msgstr ""
+msgstr "Rando"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1065
 msgid "(manually tracked)"
-msgstr ""
+msgstr "(permane sekvate)"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1075
 msgid "Unknown date"
-msgstr ""
+msgstr "Nekonata dato"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1158
 msgid "Long Term Support"
-msgstr ""
+msgstr "LongTempa Subteno"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1159
 msgid "This is the most stable series. Recommended for most users."
 msgstr ""
+"Ĉi tio estas la plej stabila serio. Rekomendita por plejparto de la uzantoj."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1162
 msgid "Hardware Enablement"
-msgstr ""
+msgstr "Ŝaltado de aparatoj"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1163
 msgid "This series is recommended for newer hardware."
-msgstr ""
+msgstr "Ĉi tiu serio estas rekomendita por novaj aparatoj."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1165
 msgid ""
 "This series sometimes provides newer kernels than the HWE series but without "
 "support for proprietary drivers."
 msgstr ""
+"Ĉi tiu serio kelkfoje provizas pli novajn kernojn ol la HWE-serio sed sen "
+"subteno por proprietaj peliloj."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1167
 msgid "This series is not officially supported."
-msgstr ""
+msgstr "Ĉi tiu serio ne estas oficiale subtenata."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1177
 msgid "Manually tracked"
-msgstr ""
+msgstr "Permane sekvate"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1179
 msgid "Tracked"
-msgstr ""
+msgstr "Sekvate"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1205
 #, python-format
 msgid "Installed kernels: %d"
-msgstr ""
+msgstr "Instalitaj kernoj: %d"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1219
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1280
 msgid "Untrack"
-msgstr ""
+msgstr "Malsekvi"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1223
 msgid "Track"
-msgstr ""
+msgstr "Sekvi"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1234
 msgid "Mark as untracked"
-msgstr ""
+msgstr "Marki kiel malsekvate"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1241
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1305
 msgid "Mark as tracked"
-msgstr ""
+msgstr "Marki kiel sekvate"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1272
 #, python-format
 msgid "Stop tracking the %s series?"
-msgstr ""
+msgstr "Ĉu haltigi sekvadon de la %s-serio?"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1276
 msgid ""
 "Without tracking, this computer will no longer receive security updates for "
 "this kernel series."
 msgstr ""
+"Sen sekvado ĉi tiu komputilo ne plu ricevos sekurecajn ĝisdatigojn por ĉi "
+"tiu kernserio."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1296
 #, python-format
 msgid "Mark the %s series as tracked?"
-msgstr ""
+msgstr "Ĉu marki la %s-serion kiel sekvatan?"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1300
 msgid ""
@@ -423,147 +437,154 @@ msgid ""
 "to ensure that an appropriate metapackage is installed or that kernel "
 "updates are handled another way."
 msgstr ""
+"Ĉi tiu serio konsideriĝos permane sekvata. Estas via respondeco certigi, ke "
+"taŭga metapako estu instalita aŭ ke kernaj ĝisdatigoj estu traktitaj "
+"alimaniere."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:104
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:285
 #: usr/share/mintsysadm/mintsysadm.ui.h:41
 msgid "Suspend"
-msgstr ""
+msgstr "Prokrasti"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:105
 #: usr/share/mintsysadm/mintsysadm.ui.h:43
 msgid "Hibernate"
-msgstr ""
+msgstr "Pasivumigi"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:106
 #: usr/share/mintsysadm/mintsysadm.ui.h:45
 msgid "Suspend then hibernate"
-msgstr ""
+msgstr "Prokrasti, tiam pasivumigi"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:107
 #: usr/share/mintsysadm/mintsysadm.ui.h:47
 msgid "Hybrid sleep"
-msgstr ""
+msgstr "Hibrida dormeto"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:130
 msgid "Suspend-to-idle (s2idle)"
-msgstr ""
+msgstr "Prokrasti-al-senokupe (s2senokupe)"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:131
 msgid "Suspend-to-RAM (S3)"
-msgstr ""
+msgstr "Prokrasti-al-RAM (S3)"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:132
 msgid "Shallow (S1)"
-msgstr ""
+msgstr "Supraĵe (S1)"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:146
 msgid "Platform (the firmware powers off)"
-msgstr ""
+msgstr "Platformo (la mikroprogramaro kurentmalŝaltas)"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:147
 msgid "Shutdown (the kernel powers off)"
-msgstr ""
+msgstr "Sistemfermo (la kerno kurentmalŝaltas)"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:211
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:223
 msgid "Default"
-msgstr ""
+msgstr "Defaŭlto"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:213
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:225
 #, python-format
 msgid "Default — %s"
-msgstr ""
+msgstr "Defaŭlto — %s"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:288
 msgid "The kernel does not support suspend."
-msgstr ""
+msgstr "La kerno ne subtenas prokraston."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:292
 msgid "The kernel supports suspend."
-msgstr ""
+msgstr "La kerno subtenas prokraston."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:293
 #, python-format
 msgid "The kernel supports suspend. Method in use: %s."
-msgstr ""
+msgstr "La kerno subtenas prokraston. Metodo uzita: %s."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:297
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:298
 msgid "Kernel support"
-msgstr ""
+msgstr "Kerna subteno"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:297
 msgid "The kernel supports hibernation."
-msgstr ""
+msgstr "La kerno subtenas pasivumigon."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:298
 msgid "The kernel does not support hibernation."
-msgstr ""
+msgstr "La kerno ne subtenas pasivumigon."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:313
 msgid "Secure Boot"
-msgstr ""
+msgstr "Sekura praŝargo"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:315
 msgid "Secure Boot is enabled and the kernel lockdown prevents hibernation."
-msgstr ""
+msgstr "Sekura praŝargo ŝaltitas kaj la kerna ŝlosigo preventas pasivumigon."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:317
 msgid "Secure Boot is enabled but the kernel lockdown is not active."
-msgstr ""
+msgstr "Sekura praŝargo ŝaltitas, sed la kerna ŝlosigo ne aktivas."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:318
 msgid "Secure Boot is disabled."
-msgstr ""
+msgstr "Sekura praŝargo malŝaltitas."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:323
 msgid "Swap"
-msgstr ""
+msgstr "Permuto"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:323
 msgid "No swap partition or swap file is in use."
-msgstr ""
+msgstr "Neniu permutosubdisko aŭ permutodosiero uzatas."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:332
 #, python-format
 msgid "Swap area in %s"
-msgstr ""
+msgstr "Permutozono en %s"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:340
 #, python-format
 msgid "The swap area (%(swap)s) is smaller than the memory (%(ram)s)."
-msgstr ""
+msgstr "La permutozono (%(swap)s) pli etas ol la memoro (%(ram)s)."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:343
 #, python-format
 msgid ""
 "The swap area (%(swap)s) is at least as large as the memory (%(ram)s)."
 msgstr ""
+"La permutozono (%(swap)s) almenaŭ same grandas kiel la memoro (%(ram)s)."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:347
 msgid "Resume device"
-msgstr ""
+msgstr "Daŭriga aparato"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:350
 #, python-format
 msgid "The resume device will be set to %s upon reboot."
-msgstr ""
+msgstr "La daŭriga aparato estos starigita al %s ĉe restartigo."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:354
 #, python-format
 msgid ""
 "The boot arguments (%s) do not match any swap partition or swap file in use."
 msgstr ""
+"La praŝargaj argumentoj (%s) ne kongruas kun iu ajn permutosubdisko aŭ "
+"permutodosiero uzata."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:358
 msgid "The noresume kernel argument is set, which prevents hibernation."
 msgstr ""
+"La nedaŭriga kerna argumento estas starigita, kio preventas pasivumigon."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:362
 msgid "No resume device is set."
-msgstr ""
+msgstr "Neniu daŭriga aparato estis starigita."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:379
 #, python-format
@@ -571,6 +592,8 @@ msgid ""
 "The resume offset (%(current)d) does not match the start of %(path)s "
 "(%(expected)d)."
 msgstr ""
+"La daŭriga deŝovo (%(current)d) ne kongruas kun la starto de %(path)s "
+"(%(expected)d)."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:381
 #, python-format
@@ -578,87 +601,95 @@ msgid ""
 "The resume device (%(major)d:%(minor)d) does not match any swap partition or "
 "swap file in use."
 msgstr ""
+"La daŭriga aparato (%(major)d:%(minor)d) ne kongruas kun iu ajn "
+"permutosubdisko aŭ permutodosiero uzata."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:385
 #, python-format
 msgid ""
 "The resume device is set to the swap file %(path)s (offset %(offset)d)."
 msgstr ""
+"La daŭriga aparato estas starigita al la permutodosiero %(path)s (deŝovo "
+"%(offset)d)."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:387
 #, python-format
 msgid "The resume device is set to %s."
-msgstr ""
+msgstr "La daŭriga aparato estas starigita al %s."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:396
 msgid "No problems detected"
-msgstr ""
+msgstr "Neniuj problemoj detektitaj"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:396
 msgid "This computer looks ready for the sleep modes above."
-msgstr ""
+msgstr "Ĉi tiu komputilo aspektas prete por la supraj dormetaj reĝimoj."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:409
 msgid "Set as resume device"
-msgstr ""
+msgstr "Starigi kiel daŭriga aparato"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:434
 msgid "The system could not be asked which sleep modes are available."
-msgstr ""
+msgstr "Ne eblas demandi la sistemon, kiuj dormetaj reĝimoj disponeblas."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:54
 msgid ""
 "A password is needed to encrypt the home directory. Make sure to communicate "
 "it to the user."
 msgstr ""
+"Pasvorto bezonatas por ĉifri la hejmdosierujon. Certiĝu komuniki ĝin al la "
+"uzanto."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:61
 msgid "Full Name"
-msgstr ""
+msgstr "Plena nomo"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:61
 #: usr/share/mintsysadm/mintsysadm.ui.h:4
 #: usr/share/mintsysadm/settings_user.ui.h:1
 msgid "Username"
-msgstr ""
+msgstr "Uzantonomo"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:61
 #: usr/lib/linuxmint/mintsysadm/page_users.py:559
 #: usr/share/mintsysadm/mintsysadm.ui.h:3
 msgid "Administrator"
-msgstr ""
+msgstr "Administranto"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:61
 #: usr/share/mintsysadm/mintsysadm.ui.h:7
 msgid "Encrypted Home Directory"
-msgstr ""
+msgstr "Ĉifrita hejmdosierujo"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:61
 #: usr/share/mintsysadm/mintsysadm.ui.h:5
 #: usr/share/mintsysadm/settings_user.ui.h:2
 msgid "Password"
-msgstr ""
+msgstr "Pasvorto"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:90
 #: usr/lib/linuxmint/mintsysadm/page_users.py:199
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:204
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:582
 msgid "Cancel"
-msgstr ""
+msgstr "Nuligi"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:90
 msgid "Add"
-msgstr ""
+msgstr "Aldoni"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:112
 msgid ""
 "Invalid username. Only lowercase letters, numbers, hyphens and underscores "
 "are allowed."
 msgstr ""
+"Nevalida uzantonomo. Nur minuskloj, nombroj, streketoj kaj substrekoj estas "
+"permesitaj."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:116
 msgid "This username is already taken."
-msgstr ""
+msgstr "Ĉi tiu uzantonomo estas jam uzata."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:126
 #: usr/lib/linuxmint/mintsysadm/page_users.py:171
@@ -666,88 +697,90 @@ msgstr ""
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:554
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:560
 msgid "The password must be at least 8 characters long."
-msgstr ""
+msgstr "La pasvorto estu almenaŭ 8 signoj longa."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:157
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:533
 msgid "Change Password"
-msgstr ""
+msgstr "Ŝanĝi pasvorton"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:160
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:536
 msgid "New password"
-msgstr ""
+msgstr "Nova pasvorto"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:160
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:536
 msgid "Confirm password"
-msgstr ""
+msgstr "Konfirmi pasvorton"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:165
 #: usr/lib/linuxmint/mintsysadm/page_users.py:246
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:548
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:660
 msgid "Show password"
-msgstr ""
+msgstr "Montri pasvorton"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:194
 msgid "An error occurred. The password was not changed."
-msgstr ""
+msgstr "Okazis eraro. La pasvorto ne estis ŝanĝita."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:200
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:583
 msgid "Generate a password"
-msgstr ""
+msgstr "Generi pasvorton"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:201
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:584
 msgid "Change"
-msgstr ""
+msgstr "Ŝanĝi"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:243
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:657
 msgid "Hide password"
-msgstr ""
+msgstr "Kaŝi pasvorton"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:257
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:681
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:682
 msgid "Passwords do not match"
-msgstr ""
+msgstr "Pasvortoj ne kongruas"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:321
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:105
 msgid "Browse for more pictures..."
-msgstr ""
+msgstr "Foliumi por pli da bildoj..."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:349
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:110
 msgid "Remove picture"
-msgstr ""
+msgstr "Forigi bildon"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:472
 msgid "Never"
-msgstr ""
+msgstr "Neniam"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:483
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:184
 msgid "No password set"
-msgstr ""
+msgstr "Neniu pasvorto starigita"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:485
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:186
 msgid "Set at login"
-msgstr ""
+msgstr "Starigi ĉe ensaluto"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:499
 msgid "This user is currently logged in."
-msgstr ""
+msgstr "Ĉi tiu uzanto estas nun ensalutinta."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:506
 msgid ""
 "The user's home directory is encrypted. To preserve access to the encrypted "
 "directory, only the user should change this password."
 msgstr ""
+"La hejmdosierujo de la uzanto estas ĉifrita. Por gardi aliron al la ĉifrita "
+"dosierujo, nur la uzanto ŝanĝu ĉi tiun pasvorton."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:521
 #, python-format
@@ -755,67 +788,69 @@ msgid ""
 "Are you sure you want to permanently delete %s and all the files associated "
 "with this user?"
 msgstr ""
+"Ĉu vi certas, ke vi volas porĉiame forigi %s kaj ĉiujn dosierojn ligitajn "
+"kun ĉi tiu uzanto?"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:67
 #: usr/share/mintsysadm/settings_user.ui.h:3
 msgid "Account Details"
-msgstr ""
+msgstr "Kontaj detaloj"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:100
 msgid "Take a photo..."
-msgstr ""
+msgstr "Foti..."
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:202
 msgid "Take a Picture"
-msgstr ""
+msgstr "Fari bildon"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:205
 msgid "Capture"
-msgstr ""
+msgstr "Kapti"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:228
 msgid "Accessing the webcam..."
-msgstr ""
+msgstr "Atingado de la retkamerao..."
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:249
 msgid "Mirror Picture"
-msgstr ""
+msgstr "Spegulbildo"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:256
 msgid "Zoom:"
-msgstr ""
+msgstr "Zomi:"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:329
 msgid "The webcam couldn't be accessed."
-msgstr ""
+msgstr "Ne eblas atingi la retkameraon."
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:536
 msgid "Current password"
-msgstr ""
+msgstr "Nuna pasvorto"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:628
 msgid "Wrong password"
-msgstr ""
+msgstr "Malĝusta pasvorto"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:632
 msgid "Internal Error"
-msgstr ""
+msgstr "Interna eraro"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:648
 msgid "An error occurred. Your password was not changed."
-msgstr ""
+msgstr "Okazis eraro. Via pasvorto ne estis ŝanĝita."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:2
 msgid "Add a new user..."
-msgstr ""
+msgstr "Aldoni novan uzanton..."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:6
 msgid "Last Login"
-msgstr ""
+msgstr "Lasta ensaluto"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:8
 msgid "Remove this user..."
-msgstr ""
+msgstr "Forigi ĉi tiun uzanton..."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:9
 msgid "Boot menu"
@@ -833,7 +868,7 @@ msgstr ""
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:12
 msgid "Delay before booting the default selection (seconds)"
-msgstr "Prokrasto antaŭ ol praŝargi la defaŭltan elekton (sekundaj)"
+msgstr "Prokrasto antaŭ ol praŝargi la defaŭltan elekton (sekundoj)"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:13
 msgid "Set the delay to -1 if you want the menu to show indefinitely."
@@ -841,11 +876,11 @@ msgstr "Metu la prokraston al -1, se vi deziras montri la menuon eterne."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:14
 msgid "0"
-msgstr ""
+msgstr "0"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:15
 msgid "Remember the last selected choice as the default"
-msgstr "Memoru la laste faritan elekton kiel la defaŭlto"
+msgstr "Memoru la laste faritan elekton kiel la defaŭlton"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:16
 msgid "Boot parameters"
@@ -878,132 +913,143 @@ msgstr "Praŝarga menuo"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:23
 msgid "Kernel series"
-msgstr ""
+msgstr "Kernserioj"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:24
 msgid ""
 "No kernel series are tracked. This computer may not receive kernel security "
 "updates.\n"
 msgstr ""
+"Neniuj kernserioj estas sekvataj. Eble ĉi tiu komputilo ne ricevos "
+"kernsekurecaj ĝisdatigoj.\n"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:26
 msgid "View all kernels"
-msgstr ""
+msgstr "Montri ĉiujn kernojn"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:27
 msgid "Automatic cleanup"
-msgstr ""
+msgstr "Aŭtomata senrubigo"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:28
 msgid "Cleanup runs weekly."
-msgstr ""
+msgstr "Senrubigo ruliĝas ĉiusemajne."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:29
 msgid "Remove older kernels automatically"
-msgstr ""
+msgstr "Forigi malnovajn kernojn aŭtomate"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:30
 msgid "Number of installed kernels to keep in each tracked series"
-msgstr ""
+msgstr "Nombro de instalitaj kernoj gardota en ĉiu sekvata serio"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:31
 msgid "The active kernel and tracked metapackages are always protected."
-msgstr ""
+msgstr "La aktiva kerno kaj sekvataj metapakoj estas ĉiam protektitaj."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:32
 msgid "History"
-msgstr ""
+msgstr "Historio"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:33
 msgid "Clean up now"
-msgstr ""
+msgstr "Senrubigi nun"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:34
 msgid "Kernels"
-msgstr ""
+msgstr "Kernoj"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:35
 msgid "Environment variables"
-msgstr ""
+msgstr "Medivariabloj"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:36
 msgid "Set system-wide environment variables using the NAME=VALUE format."
-msgstr ""
+msgstr "Agordi tutsistemajn medivariablojn uzante NOMO=VALORO-formo."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:37
 msgid "Log out and log back in for changes to take effect."
-msgstr ""
+msgstr "Elsalutu kaj denove ensalutu por efektivigi la ŝanĝojn."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:38
 msgid "Environment Variables"
-msgstr ""
+msgstr "Medivariabloj"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:39
 msgid "Allowed sleep modes"
-msgstr ""
+msgstr "Permesitaj dormetaj reĝimoj"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:40
 msgid "Choose the sleep modes you want to allow."
-msgstr ""
+msgstr "Elektu la dormetajn reĝimojn, kiujn vi volas permesi."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:42
 msgid ""
 "Keeps the session in memory (RAM). The computer is still running but uses "
 "only a bit of power."
 msgstr ""
+"Gardas la seancon en memoro (RAM). La komputilo ankoraŭ ruliĝas, sed uzas "
+"nur malmulte da kurento."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:44
 msgid "Saves the session to disk (Swap). Shuts down the computer."
-msgstr ""
+msgstr "Konservas la seancon sur diskon (Permuto). Malŝaltas la komputilon."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:46
 msgid ""
 "Suspends for a while (systemd decides how long, based on battery power), "
 "then hibernates."
 msgstr ""
+"Prokrastas iom da tempo (systemd decidas kiom longe, bazite sur bateria "
+"stato), tiam pasivumigas."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:48
 msgid "Suspends but also saves the session to disk (Swap)."
-msgstr ""
+msgstr "Prokrastas sed ankaŭ konservas la seancon sur diskon (Permuto)."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:49
 msgid "Suspend method"
-msgstr ""
+msgstr "Prokrasta metodo"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:50
 msgid ""
 "This is the method used to suspend the computer. Only the methods offered by "
 "your BIOS/firmware can be chosen."
 msgstr ""
+"Ĉi tio estas la metodo uzita por prokrasti la komputilon. Nur la metodoj "
+"disponigitaj de via BIOS/mikroprogramaro povas esti elektitaj."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:51
 msgid "Hibernation method"
-msgstr ""
+msgstr "Pasivumiga metodo"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:52
 msgid "This is method used to power off the computer during hibernation."
 msgstr ""
+"Ĉi tio estas la metodo por kurentmalŝalti la komputilon dum pasivumigo."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:53
 msgid "Current state"
-msgstr ""
+msgstr "Nuna stato"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:54
 msgid "Fix any detected issues to make allowed sleep modes available."
 msgstr ""
+"Riparu ajnajn detektitajn problemojn por disponigi permesitajn dormetajn "
+"reĝimojn."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:55
 msgid "Available sleep modes"
-msgstr ""
+msgstr "Disponeblaj dormetaj reĝimoj"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:56
 msgid "These sleep modes should work right now."
-msgstr ""
+msgstr "Ĉi tiuj dormetaj reĝimoj devus funkcii nun."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:57
 msgid "Sleep Modes"
-msgstr ""
+msgstr "Dormetaj reĝimoj"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:59
 msgid "Updating the boot menu"
-msgstr "Ĝisdatigado de la praŝarga menuo"
+msgstr "Ĝisdatigo de la praŝarga menuo"

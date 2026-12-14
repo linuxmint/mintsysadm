@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-10-26 13:35+0000\n"
-"PO-Revision-Date: 2026-11-13 17:10+0000\n"
+"PO-Revision-Date: 2026-11-26 17:40+0000\n"
 "Last-Translator: Alberlan Lopes <alberlan@gmail.com>\n"
 "Language-Team: Brazilian Portuguese <pt_BR@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:49+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 "Language: pt_BR\n"
 
 #: generate_desktop_files:26 generate_desktop_files:74
@@ -562,26 +562,30 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:347
 msgid "Resume device"
-msgstr ""
+msgstr "Retomar dispositivo"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:350
 #, python-format
 msgid "The resume device will be set to %s upon reboot."
 msgstr ""
+"O dispositivo de retomada será definido como %s após a reinicialização."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:354
 #, python-format
 msgid ""
 "The boot arguments (%s) do not match any swap partition or swap file in use."
 msgstr ""
+"Os argumentos de inicialização (%s) não correspondem a nenhuma partição de "
+"swap ou arquivo de swap em uso."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:358
 msgid "The noresume kernel argument is set, which prevents hibernation."
 msgstr ""
+"O argumento de kernel 'noresume' está definido, o que impede a hibernação."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:362
 msgid "No resume device is set."
-msgstr ""
+msgstr "Nenhum dispositivo de retomada está definido."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:379
 #, python-format
@@ -589,6 +593,8 @@ msgid ""
 "The resume offset (%(current)d) does not match the start of %(path)s "
 "(%(expected)d)."
 msgstr ""
+"O deslocamento de retomada (%(current)d) não coincide com o início de "
+"%(path)s (%(expected)d)."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:381
 #, python-format
@@ -596,17 +602,21 @@ msgid ""
 "The resume device (%(major)d:%(minor)d) does not match any swap partition or "
 "swap file in use."
 msgstr ""
+"O dispositivo de retomada (%(major)d:%(minor)d) não corresponde a nenhuma "
+"partição ou arquivo de troca (swap) em uso."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:385
 #, python-format
 msgid ""
 "The resume device is set to the swap file %(path)s (offset %(offset)d)."
 msgstr ""
+"O dispositivo de retomada está definido para o arquivo de troca %(path)s "
+"(deslocamento %(offset)d)."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:387
 #, python-format
 msgid "The resume device is set to %s."
-msgstr ""
+msgstr "O mecanismo de retomada está definido como %s."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:396
 msgid "No problems detected"
@@ -915,6 +925,8 @@ msgid ""
 "No kernel series are tracked. This computer may not receive kernel security "
 "updates.\n"
 msgstr ""
+"Nenhuma série de kernel está monitorada. Este computador pode não receber "
+"atualizações de segurança do kernel.\n"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:26
 msgid "View all kernels"

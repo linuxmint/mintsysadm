@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-10-26 13:35+0000\n"
-"PO-Revision-Date: 2026-11-08 21:29+0000\n"
+"PO-Revision-Date: 2026-12-02 16:10+0000\n"
 "Last-Translator: Dimitris Spentzos <Unknown>\n"
 "Language-Team: Greek <el@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:49+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: generate_desktop_files:26 generate_desktop_files:74
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:99
@@ -77,7 +77,7 @@ msgstr "Προσθήκη μεταβλητής περιβάλλοντος"
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:138
 msgid "Enter the variable in NAME=VALUE format."
-msgstr "Εισαγάγετε τη μεταβλητή σε μορφή ΟΝΟΜΑ=ΤΙΜΗ."
+msgstr "Εισαγάγετε τη μεταβλητή σε μορφή «ΟΝΟΜΑ=ΤΙΜΗ»."
 
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:167
 msgid "Quit"
@@ -120,7 +120,7 @@ msgstr ""
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:353
 msgid "Environment variables must use the NAME=VALUE format."
 msgstr ""
-"Οι μεταβλητές περιβάλλοντος πρέπει να χρησιμοποιούν τη μορφή ΟΝΟΜΑ=ΤΙΜΗ."
+"Οι μεταβλητές περιβάλλοντος πρέπει να χρησιμοποιούν τη μορφή «ΟΝΟΜΑ=ΤΙΜΗ»."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:247
 msgid "All kernels"
@@ -185,18 +185,18 @@ msgstr "Ενεργός, προστατευόμενος"
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:323
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:492
 msgid "Installed"
-msgstr ""
+msgstr "Εγκατεστημένος"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:304
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:321
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:490
 msgid "Installed, protected"
-msgstr ""
+msgstr "Εγκατεστημένος, προστατευόμενος"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:306
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:326
 msgid "Available"
-msgstr ""
+msgstr "Διαθέσιμος"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:373
 msgid "Version"
@@ -256,6 +256,8 @@ msgid ""
 "The following packages will be removed. The active kernel and tracked "
 "metapackages are protected."
 msgstr ""
+"Τα ακόλουθα πακέτα θα αφαιρεθούν. Ο ενεργός πυρήνας και τα παρακολουθούμενα "
+"μεταπακέτα προστατεύονται."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:700
 msgid "Packages to keep"
@@ -298,12 +300,12 @@ msgstr "Δεν έχουν εκτελεστεί εκκαθαρίσεις ακόμ
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:943
 #, python-format
 msgid "%d packages removed"
-msgstr ""
+msgstr "%d αφαιρέσεις πακέτων"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:945
 #, python-format
 msgid ", %d skipped"
-msgstr ""
+msgstr ", %d παραλείψεις"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:973
 #: usr/share/mintsysadm/mintsysadm.ui.h:22
@@ -314,7 +316,7 @@ msgstr "Ενεργός πυρήνας:"
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:986
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1045
 msgid "Unknown"
-msgstr ""
+msgstr "Άγνωστη"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:979
 msgid "Tracked series:"
@@ -349,7 +351,7 @@ msgstr "Αιχμής"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1065
 msgid "(manually tracked)"
-msgstr ""
+msgstr "(χειροκίνητη παρακολούθηση)"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1075
 msgid "Unknown date"
@@ -366,7 +368,7 @@ msgstr ""
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1162
 msgid "Hardware Enablement"
-msgstr ""
+msgstr "Αξιοποίησης υλικού"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1163
 msgid "This series is recommended for newer hardware."
@@ -390,7 +392,7 @@ msgstr "Χειροκίνητη παρακολούθηση"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1179
 msgid "Tracked"
-msgstr ""
+msgstr "Παρακολουθείται"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1205
 #, python-format
@@ -439,6 +441,9 @@ msgid ""
 "to ensure that an appropriate metapackage is installed or that kernel "
 "updates are handled another way."
 msgstr ""
+"Αυτή η σειρά θα θεωρείται χειροκίνητα παρακολουθούμενη. Είναι δική σας "
+"ευθύνη να διασφαλίσετε ότι έχει εγκατασταθεί το κατάλληλο μεταπακέτο ή ότι ο "
+"χειρισμός των ενημερώσεων του πυρήνα γίνεται με κάποιον άλλο τρόπο."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:104
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:285
@@ -463,23 +468,23 @@ msgstr "Υβριδική αδράνεια"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:130
 msgid "Suspend-to-idle (s2idle)"
-msgstr ""
+msgstr "Suspend-to-idle (s2idle)"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:131
 msgid "Suspend-to-RAM (S3)"
-msgstr ""
+msgstr "Suspend-to-RAM (S3)"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:132
 msgid "Shallow (S1)"
-msgstr ""
+msgstr "Shallow (S1)"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:146
 msgid "Platform (the firmware powers off)"
-msgstr ""
+msgstr "Πλατφόρμα (απενεργοποίηση υλικολογισμικού)"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:147
 msgid "Shutdown (the kernel powers off)"
-msgstr ""
+msgstr "Τερματισμός (απενεργοποίηση πυρήνα)"
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:211
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:223
@@ -572,21 +577,25 @@ msgstr "Συνέχιση συσκευής"
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:350
 #, python-format
 msgid "The resume device will be set to %s upon reboot."
-msgstr ""
+msgstr "Το «%s» θα οριστεί ως συσκευή συνέχισης κατά την επανεκκίνηση."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:354
 #, python-format
 msgid ""
 "The boot arguments (%s) do not match any swap partition or swap file in use."
 msgstr ""
+"Τα ορίσματα εκκίνησης (%s) δεν αντιστοιχούν σε κανένα διαμέρισμα ή αρχείο "
+"swap σε χρήση."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:358
 msgid "The noresume kernel argument is set, which prevents hibernation."
 msgstr ""
+"Έχει προστεθεί το όρισμα πυρήνα «noresume», το οποίο δεν επιτρέπει την "
+"αδρανοποίηση."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:362
 msgid "No resume device is set."
-msgstr ""
+msgstr "Δεν έχει οριστεί συσκευή συνέχισης."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:379
 #, python-format
@@ -594,6 +603,8 @@ msgid ""
 "The resume offset (%(current)d) does not match the start of %(path)s "
 "(%(expected)d)."
 msgstr ""
+"Η μετατόπιση συνέχισης (%(current)d) δεν αντιστοιχεί στην αρχή του "
+"«%(path)s» (%(expected)d)."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:381
 #, python-format
@@ -601,17 +612,21 @@ msgid ""
 "The resume device (%(major)d:%(minor)d) does not match any swap partition or "
 "swap file in use."
 msgstr ""
+"Η συσκευή συνέχισης (%(major)d:%(minor)d) δεν αντιστοιχεί σε κανένα "
+"διαμέρισμα ή αρχείο swap σε χρήση."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:385
 #, python-format
 msgid ""
 "The resume device is set to the swap file %(path)s (offset %(offset)d)."
 msgstr ""
+"Το αρχείο swap «%(path)s» (μετατόπιση: %(offset)d) έχει οριστεί ως συσκευή "
+"συνέχισης."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:387
 #, python-format
 msgid "The resume device is set to %s."
-msgstr ""
+msgstr "Το «%s» έχει οριστεί ως συσκευή συνέχισης."
 
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:396
 msgid "No problems detected"
@@ -629,6 +644,8 @@ msgstr "Ορισμός ως συσκευή συνέχισης"
 #: usr/lib/linuxmint/mintsysadm/page_sleep_modes.py:434
 msgid "The system could not be asked which sleep modes are available."
 msgstr ""
+"Δεν ήταν δυνατή η ερώτηση στο σύστημα σχετικά με τις διαθέσιμες καταστάσεις "
+"αδράνειας."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:54
 msgid ""
@@ -760,7 +777,7 @@ msgstr "Ποτέ"
 #: usr/lib/linuxmint/mintsysadm/page_users.py:483
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:184
 msgid "No password set"
-msgstr ""
+msgstr "Δεν έχει οριστεί κωδικός πρόσβασης"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:485
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:186
@@ -769,7 +786,7 @@ msgstr "Ορισμός κατά τη σύνδεση"
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:499
 msgid "This user is currently logged in."
-msgstr ""
+msgstr "Αυτός ο χρήστης είναι συνδεδεμένος αυτήν τη στιγμή."
 
 #: usr/lib/linuxmint/mintsysadm/page_users.py:506
 msgid ""
@@ -820,7 +837,7 @@ msgstr "Ζουμ:"
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:329
 msgid "The webcam couldn't be accessed."
-msgstr ""
+msgstr "Δεν ήταν δυνατή η πρόσβαση στην κάμερα web."
 
 #: usr/lib/linuxmint/mintsysadm/settings_user.py:536
 msgid "Current password"
@@ -921,6 +938,8 @@ msgid ""
 "No kernel series are tracked. This computer may not receive kernel security "
 "updates.\n"
 msgstr ""
+"Δεν υπάρχει καμία σειρά πυρήνων υπό παρακολούθηση. Αυτός ο υπολογιστής "
+"ενδέχεται να μην λαμβάνει ενημερώσεις ασφαλείας πυρήνα.\n"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:26
 msgid "View all kernels"
@@ -941,10 +960,13 @@ msgstr "Αυτόματη αφαίρεση παλαιότερων πυρήνων"
 #: usr/share/mintsysadm/mintsysadm.ui.h:30
 msgid "Number of installed kernels to keep in each tracked series"
 msgstr ""
+"Αριθμός εγκατεστημένων πυρήνων προς διατήρηση στην εκάστοτε παρακολουθούμενη "
+"σειρά"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:31
 msgid "The active kernel and tracked metapackages are always protected."
 msgstr ""
+"Ο ενεργός πυρήνας και τα παρακολουθούμενα μεταπακέτα προστατεύονται πάντα."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:32
 msgid "History"
@@ -965,10 +987,13 @@ msgstr "Μεταβλητές περιβάλλοντος"
 #: usr/share/mintsysadm/mintsysadm.ui.h:36
 msgid "Set system-wide environment variables using the NAME=VALUE format."
 msgstr ""
+"Ορίστε μεταβλητές περιβάλλοντος σε επίπεδο συστήματος με τη μορφή "
+"«ΟΝΟΜΑ=ΤΙΜΗ»."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:37
 msgid "Log out and log back in for changes to take effect."
 msgstr ""
+"Αποσυνδεθείτε και συνδεθείτε εκ νέου για να τεθούν σε ισχύ οι αλλαγές."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:38
 msgid "Environment Variables"
@@ -1001,10 +1026,15 @@ msgid ""
 "Suspends for a while (systemd decides how long, based on battery power), "
 "then hibernates."
 msgstr ""
+"Η λειτουργία του συστήματος αναστέλλεται για λίγο (το χρονικό διάστημα "
+"προσδιορίζεται από το systemd, με βάση το επίπεδο της μπαταρίας) και, στη "
+"συνέχεια, πραγματοποιείται αδρανοποίηση."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:48
 msgid "Suspends but also saves the session to disk (Swap)."
 msgstr ""
+"Η λειτουργία του συστήματος αναστέλλεται, αλλά η συνεδρία αποθηκεύεται και "
+"στον δίσκο (swap)."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:49
 msgid "Suspend method"
@@ -1015,6 +1045,9 @@ msgid ""
 "This is the method used to suspend the computer. Only the methods offered by "
 "your BIOS/firmware can be chosen."
 msgstr ""
+"Πρόκειται για τη μέθοδο που χρησιμοποιείται για την αναστολή της λειτουργίας "
+"του υπολογιστή. Μπορείτε να επιλέξετε ανάμεσα στις μεθόδους που προσφέρονται "
+"από το BIOS/υλικολογισμικό σας."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:51
 msgid "Hibernation method"
@@ -1033,6 +1066,8 @@ msgstr "Τρέχουσα κατάσταση"
 #: usr/share/mintsysadm/mintsysadm.ui.h:54
 msgid "Fix any detected issues to make allowed sleep modes available."
 msgstr ""
+"Διορθώστε τυχόν εντοπισμένα προβλήματα για να γίνουν διαθέσιμες οι "
+"επιτρεπόμενες καταστάσεις αδράνειας."
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:55
 msgid "Available sleep modes"

@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
 "POT-Creation-Date: 2026-10-26 13:35+0000\n"
-"PO-Revision-Date: 2026-11-14 13:44+0000\n"
+"PO-Revision-Date: 2026-12-05 18:35+0000\n"
 "Last-Translator: Alexey Fedorov <Unknown>\n"
 "Language-Team: Russian <ru@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:49+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
 #: generate_desktop_files:26 generate_desktop_files:74
 #: usr/lib/linuxmint/mintsysadm/mintsysadm.py:99
@@ -145,7 +145,7 @@ msgstr "Установить"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:270
 msgid "Series"
-msgstr "Серия"
+msgstr "Ветка"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:272
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:284
@@ -156,7 +156,7 @@ msgstr "Все"
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:282
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:374
 msgid "Flavor"
-msgstr "Flavor"
+msgstr "Вариант"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:296
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:375
@@ -314,11 +314,11 @@ msgstr "Неизвестно"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:979
 msgid "Tracked series:"
-msgstr "Отслеживаемая серия"
+msgstr "Отслеживаемая ветка:"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:985
 msgid "Versions kept per tracked series:"
-msgstr "Количество версий, сохраняемых для каждой отслеживаемой серии:"
+msgstr "Количество хранимых версий на отслеживаемую ветку:"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1007
 msgid "Kernel version"
@@ -358,7 +358,7 @@ msgstr "Долгосрочная поддержка (LTS)"
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1159
 msgid "This is the most stable series. Recommended for most users."
 msgstr ""
-"Это самая стабильная серия. Рекомендуется для большинства пользователей."
+"Это самая стабильная ветка. Рекомендуется для большинства пользователей."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1162
 msgid "Hardware Enablement"
@@ -366,19 +366,19 @@ msgstr "Поддержка аппаратного обеспечения (HWE)"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1163
 msgid "This series is recommended for newer hardware."
-msgstr "Эта серия рекомендуется для наиболее современного оборудования."
+msgstr "Эта ветка рекомендуется для наиболее современного оборудования."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1165
 msgid ""
 "This series sometimes provides newer kernels than the HWE series but without "
 "support for proprietary drivers."
 msgstr ""
-"В этой серии иногда предлагаются более новые ядра, чем в серии HWE, но без "
+"В этой ветке иногда предлагаются более новые ядра, чем в серии HWE, но без "
 "поддержки проприетарных драйверов."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1167
 msgid "This series is not officially supported."
-msgstr "Эта серия официально не поддерживается."
+msgstr "Эта ветка официально не поддерживается."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1177
 msgid "Manually tracked"
@@ -414,7 +414,7 @@ msgstr "Пометить как отслеживаемую"
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1272
 #, python-format
 msgid "Stop tracking the %s series?"
-msgstr "Прекратить отслеживание серии %s?"
+msgstr "Прекратить отслеживание ветки %s?"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1276
 msgid ""
@@ -422,12 +422,12 @@ msgid ""
 "this kernel series."
 msgstr ""
 "Без отслеживания этот компьютер больше не будет получать обновления "
-"безопасности для данной серии ядра."
+"безопасности для данной ветки ядра."
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1296
 #, python-format
 msgid "Mark the %s series as tracked?"
-msgstr "Отметить серию %s как отслеживаемую?"
+msgstr "Отметить ветку %s как отслеживаемую?"
 
 #: usr/lib/linuxmint/mintsysadm/page_kernels.py:1300
 msgid ""
@@ -435,7 +435,7 @@ msgid ""
 "to ensure that an appropriate metapackage is installed or that kernel "
 "updates are handled another way."
 msgstr ""
-"Эта серия будет считаться отслеживаемой вручную. Вы сами должны позаботиться "
+"Эта ветка будет считаться отслеживаемой вручную. Вы сами должны позаботиться "
 "о том, чтобы был установлен соответствующий метапакет или чтобы обновления "
 "ядра выполнялись каким-либо иным способом."
 
@@ -923,14 +923,14 @@ msgstr "Загрузочное меню"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:23
 msgid "Kernel series"
-msgstr "Серия ядра"
+msgstr "Ветка ядра"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:24
 msgid ""
 "No kernel series are tracked. This computer may not receive kernel security "
 "updates.\n"
 msgstr ""
-"Ни одна серия ядра не отслеживается. На этот компьютер могут не поступать "
+"Ни одна ветка ядра не отслеживается. На этот компьютер могут не поступать "
 "обновления безопасности для ядра.\n"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:26
@@ -951,9 +951,7 @@ msgstr "Удалять старые ядра автоматически"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:30
 msgid "Number of installed kernels to keep in each tracked series"
-msgstr ""
-"Кол-во установленных ядер, которые следует сохранять в каждой отслеживаемой "
-"серии"
+msgstr "Количество хранимых ядер в каждой отслеживаемой ветке"
 
 #: usr/share/mintsysadm/mintsysadm.ui.h:31
 msgid "The active kernel and tracked metapackages are always protected."
