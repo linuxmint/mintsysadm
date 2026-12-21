@@ -242,6 +242,13 @@ class KernelsWidget:
                 packages.add(package_name)
         return packages
 
+    @staticmethod
+    def with_candidate_release(package):
+        # Naming the release lets apt take dependencies from it as well, which
+        # a kernel from a low priority release such as backports may need.
+        archive = package.candidate.origins[0].archive
+        return f"{package.name}/{archive}" if archive else package.name
+
     def on_all_kernels_clicked(self, button):
         dialog = Gtk.Dialog(
             title=_("All kernels"),
@@ -507,7 +514,7 @@ class KernelsWidget:
         else:
             cache = apt.Cache()
             packages = sorted(
-                package_name
+                self.with_candidate_release(cache[package_name])
                 for package_name in self.get_kernel_packages(kernel)
                 if not cache[package_name].is_installed
                 if package_name.startswith((
