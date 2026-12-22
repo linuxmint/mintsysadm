@@ -175,13 +175,16 @@ class KernelsWidget:
                     f"{quote(package_name, safe='')}"
                 )
             else:
-                changelog_version = changelog_version.split("~", 1)[0]
+                source_name = package_version.source_name or "linux"
+                if source_name.startswith("linux-signed"):
+                    source_name = source_name.replace("linux-signed", "linux", 1)
+                prefix = source_name[:4] if source_name.startswith("lib") else source_name[0]
                 changelog_url = (
-                    "https://changelogs.ubuntu.com/changelogs/pool/main/l/"
-                    f"linux/linux_{changelog_version}/changelog"
+                    f"https://changelogs.ubuntu.com/changelogs/pool/main/{prefix}/"
+                    f"{source_name}/{source_name}_{changelog_version}/changelog"
                 )
                 bug_reports_url = (
-                    "https://launchpad.net/ubuntu/+source/linux/+bugs"
+                    f"https://launchpad.net/ubuntu/+source/{source_name}/+bugs"
                     f"?field.searchtext={kernel_version}"
                 )
             active = self._is_kernel_active(
