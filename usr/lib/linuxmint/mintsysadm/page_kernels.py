@@ -176,6 +176,13 @@ class KernelsWidget:
                 )
             else:
                 source_name = package_version.source_name or "linux"
+                built_using = package_version.record.get("Built-Using", "")
+                for group in apt_pkg.parse_depends(built_using):
+                    name, version, relation = group[0]
+                    if name.startswith("linux") and relation == "=":
+                        source_name = name
+                        changelog_version = version
+                        break
                 if source_name.startswith("linux-signed"):
                     source_name = source_name.replace("linux-signed", "linux", 1)
                 prefix = source_name[:4] if source_name.startswith("lib") else source_name[0]
